@@ -1,0 +1,98 @@
+version: 2
+
+# Run:  dbt test --target stg --select tag:stg
+# The STG dimensions have no surrogate keys (the DWH makes them): they are tested on their natural columns.
+sources:
+  - name: stg
+    database: "{{ env_var('DB_STG') }}"
+    schema: stg
+    config:
+      tags: [stg]
+    tables:
+      - name: obt_job
+        columns:
+          - name: link
+            tests: [unique, not_null]
+          - name: title
+            tests: [not_null]
+      - name: obt_university
+        columns:
+          - name: university
+            tests: [not_null]
+          - name: program_id
+            tests: [not_null]
+          - name: course_code
+            tests: [not_null]
+          - name: course_type
+            tests:
+              - accepted_values: {values: [compulsory, elective, project]}
+      - name: bridge_rules
+        columns:
+          - name: rule_type
+            tests: [not_null]
+          - name: rule_key
+            tests: [not_null]
+      - name: load_audit
+        columns:
+          - {name: stg_table, tests: [unique, not_null]}
+
+      # dimensions of the data: the natural key of each is also a UNIQUE constraint in the table (dim_course: singular test)
+      - name: dim_job
+        columns:
+          - {name: link, tests: [unique, not_null]}
+      - name: dim_company
+      - name: dim_location
+        columns:
+          - {name: full_location, tests: [unique]}
+      - name: dim_applicant_level
+      - name: dim_salary_terms
+      - name: dim_work
+      - name: dim_date
+        columns:
+          - {name: full_date, tests: [unique, not_null]}
+      - name: dim_university
+        columns:
+          - {name: university, tests: [unique]}
+      - name: dim_faculty
+      - name: dim_program
+        columns:
+          - {name: program_id, tests: [unique, not_null]}
+      - name: dim_course
+      - name: dim_term
+
+      # bridge dimensions: still keyed by the id of the bridge file, with an Unknown row (they are loaded by their own jobs)
+      - name: dim_skill
+        columns:
+          - {name: skill_key, tests: [unique, not_null]}
+          - name: skill_name
+            tests: [unique]
+      - name: dim_role
+        columns:
+          - {name: role_key, tests: [unique, not_null]}
+          - name: role_name
+            tests: [unique]
+
+      - name: job_role
+        columns:
+          - name: job_link
+            tests:
+              - unique
+              - relationships: {to: "source('stg', 'dim_job')", field: link}
+          - name: role_id
+            tests:
+              - relationships: {to: "source('stg', 'dim_role')", field: role_key}
+      - name: job_skills
+        columns:
+          - name: job_link
+            tests:
+              - relationships: {to: "source('stg', 'dim_job')", field: link}
+          - name: skill_id
+            tests:
+              - relationships: {to: "source('stg', 'dim_skill')", field: skill_key}
+          - {name: match_strength, tests: [not_null]}
+      - name: course_skills
+        columns:
+          - name: skill_id
+            tests:
+              - relationships: {to: "source('stg', 'dim_skill')", field: skill_key}
+          - {name: match_strength, tests: [not_null]}

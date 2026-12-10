@@ -1,0 +1,55 @@
+version: 2
+
+# Tests of the warehouse itself:  dbt test --target dwh --select tag:dwh
+sources:
+  - name: dwh
+    database: "{{ env_var('DB_DWH') }}"
+    schema: dwh
+    config:
+      tags: [dwh]
+    tables:
+      - name: dim_job
+      - name: dim_company
+      - name: dim_location
+      - name: dim_applicant_level
+      - name: dim_salary_terms
+      - name: dim_work
+      - name: dim_date
+      - name: dim_skill
+      - name: dim_role
+      - name: dim_university
+      - name: dim_faculty
+      - name: dim_program
+      - name: dim_course
+      - name: dim_term
+      - name: fact_job_post
+        columns:
+          - {name: job_key, tests: [not_null, unique]}
+      - name: fact_job_skill
+        columns:
+          - name: match_strength
+            tests:
+              - not_null
+      - name: fact_program_course
+        columns:
+          - name: course_type
+            tests:
+              - accepted_values: {values: [compulsory, elective, project]}
+      - name: fact_course_skill
+        columns:
+          - name: match_strength
+            tests:
+              - not_null
+      - name: fact_program_role
+        columns:
+          - name: relevance
+            tests:
+              - accepted_values: {values: [primary, secondary, weak, unknown]}
+          - name: fit_source
+            tests:
+              - accepted_values: {values: [data, manual_prior]}
+      - name: fact_skill_gap
+        columns:
+          - name: gap_status
+            tests:
+              - accepted_values: {values: [gap, partial, covered]}

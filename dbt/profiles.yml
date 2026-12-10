@@ -1,0 +1,20 @@
+# Two targets, because one dbt run talks to ONE database.
+#   dbt test --target stg   -> jobpulse_stg
+#   dbt test --target dwh   -> jobpulse_dwh  (the mart models are built here too)
+# Host, port, user and password come from the environment (.env), never from this file.
+jobpulse:
+  target: stg
+  outputs:
+    stg: &base
+      type: postgres
+      host: "{{ env_var('PG_HOST') }}"
+      port: "{{ env_var('PG_INTERNAL_PORT') | as_number }}"
+      user: "{{ env_var('PG_USER') }}"
+      password: "{{ env_var('PG_PASSWORD') }}"
+      dbname: "{{ env_var('DB_STG') }}"
+      schema: stg
+      threads: 2
+    dwh:
+      <<: *base
+      dbname: "{{ env_var('DB_DWH') }}"
+      schema: mart

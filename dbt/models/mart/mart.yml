@@ -1,0 +1,54 @@
+version: 2
+
+models:
+  - name: mart_job_postings
+    columns:
+      - {name: job_post_id, tests: [unique, not_null]}
+      - {name: job_key, tests: [unique, not_null]}
+      - {name: title, tests: [not_null]}
+  - name: mart_role_demand
+    columns:
+      - {name: role_key, tests: [unique, not_null]}
+      - {name: role_name, tests: [not_null]}
+  - name: mart_skill_demand
+    columns:
+      - {name: role_name, tests: [not_null]}
+      - {name: skill_name, tests: [not_null]}
+      - name: demand_pct
+        tests:
+          - not_null
+  - name: mart_course_catalog
+    columns:
+      - {name: program_course_id, tests: [unique, not_null]}
+      - {name: university, tests: [not_null]}
+      - name: course_type
+        tests:
+          - accepted_values: {values: [compulsory, elective, project]}
+  - name: mart_program_skill_coverage
+    columns:
+      - {name: program_name, tests: [not_null]}
+      - {name: skill_name, tests: [not_null]}
+      - {name: coverage_weight, tests: [not_null]}
+  - name: mart_program_role_fit
+    columns:
+      - {name: program_role_key, tests: [unique, not_null]}
+      - name: relevance
+        tests:
+          - accepted_values: {values: [primary, secondary, weak, unknown]}
+  - name: mart_skill_gap
+    columns:
+      - {name: skill_gap_key, tests: [unique, not_null]}
+      - {name: is_latest_snapshot, tests: [not_null]}
+      - {name: program_name, tests: [not_null]}
+      - {name: role_name, tests: [not_null]}
+      - {name: skill_name, tests: [not_null]}
+      - name: gap_status
+        tests:
+          - accepted_values: {values: [gap, partial, covered]}
+      - name: role_relevance
+        tests:
+          - accepted_values: {values: [primary, secondary, weak, unknown]}
+  - name: mart_program_summary
+    columns:
+      - {name: program_key, tests: [unique, not_null]}
+      - {name: university, tests: [not_null]}

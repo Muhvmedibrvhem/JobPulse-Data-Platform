@@ -1,0 +1,4 @@
+requests
+beautifulsoup4==4.12.3
+pandas==2.0.3   # 2.0.3 is the last version for Python 3.8 (the Airflow image)
+pyyaml

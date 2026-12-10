@@ -1,0 +1,55 @@
+program_key,program_code,program_name,university,data_origin,faculty,degree_level,program_total_credit_hours,courses,credit_hours_total,compulsory_courses,skills_covered,skills_partly_covered,primary_roles,secondary_roles,gap_skills,avg_gap_score
+1,CS,Computer Science,Tanta University,real,Faculty of Computers and Informatics,Bachelor,138,62,172.0,40,54,11,2,9,137,17.57
+2,IS,Information Systems,Tanta University,real,Faculty of Computers and Informatics,Bachelor,138,67,187.0,41,53,21,4,10,139,13.86
+3,IT,Information Technology,Tanta University,real,Faculty of Computers and Informatics,Bachelor,138,62,172.0,40,52,14,2,6,115,19.40
+4,SE,Software Engineering,Tanta University,real,Faculty of Computers and Informatics,Bachelor,138,63,175.0,41,43,12,2,7,140,14.59
+5,CS,Computer Science,Ain Shams University,real,Faculty of Computer and Information Sciences,Bachelor,140,51,150.0,37,60,13,1,8,116,19.67
+6,IS,Information Systems,Ain Shams University,real,Faculty of Computer and Information Sciences,Bachelor,,44,131.0,37,58,10,5,9,146,14.12
+7,CSY,Computer Systems,Ain Shams University,real,Faculty of Computer and Information Sciences,Bachelor,140,44,130.0,34,52,9,2,8,120,16.39
+8,SCO,Scientific Computing,Ain Shams University,real,Faculty of Computer and Information Sciences,Bachelor,140,59,174.0,37,63,17,2,6,121,16.08
+9,IT,Information Technology,Assiut University,real,Faculty of Computers and Information,Bachelor,144,71,188.0,37,32,27,1,6,109,22.29
+10,CS,Computer Science,Assiut University,real,Faculty of Computers and Information,Bachelor,144,76,203.0,37,34,24,0,6,92,22.46
+11,IS,Information Systems,Assiut University,real,Faculty of Computers and Information,Bachelor,144,68,179.0,37,31,24,3,2,97,17.38
+12,IT,Information Technology,Menoufia University,real,Faculty of Computers and Information,Bachelor,,49,141.0,41,36,16,1,6,110,22.81
+13,CS,Computer Science,Menoufia University,real,Faculty of Computers and Information,Bachelor,,62,180.0,37,39,19,0,7,109,19.26
+14,CS,Computer Science,Cairo University,synthetic,Faculty of Computers and Information,Bachelor,146,58,164.0,39,36,29,1,9,130,19.25
+15,IS,Information Systems,Cairo University,synthetic,Faculty of Computers and Information,Bachelor,134,52,146.0,39,31,28,4,6,127,14.16
+16,IT,Information Technology,Cairo University,synthetic,Faculty of Computers and Information,Bachelor,140,56,158.0,37,33,28,4,7,131,17.25
+17,AI,Artificial Intelligence,Cairo University,synthetic,Faculty of Computers and Information,Bachelor,142,56,157.0,38,31,26,2,4,97,15.72
+18,CS,Computer Science,Alexandria University,synthetic,Faculty of Computers and Information,Bachelor,137,54,152.0,40,30,32,1,10,140,18.10
+19,IS,Information Systems,Alexandria University,synthetic,Faculty of Computers and Information,Bachelor,140,56,158.0,39,32,37,4,9,142,13.47
+20,IT,Information Technology,Alexandria University,synthetic,Faculty of Computers and Information,Bachelor,137,55,155.0,37,30,31,4,7,132,17.11
+21,CS,Computer Science,Helwan University,synthetic,Faculty of Computers and Information,Bachelor,146,56,158.0,39,32,25,0,5,71,29.69
+22,IS,Information Systems,Helwan University,synthetic,Faculty of Computers and Information,Bachelor,140,55,155.0,38,33,27,3,5,109,13.94
+23,IT,Information Technology,Helwan University,synthetic,Faculty of Computers and Information,Bachelor,140,56,158.0,39,30,31,3,8,131,17.55
+24,AI,Artificial Intelligence,Helwan University,synthetic,Faculty of Computers and Information,Bachelor,139,56,157.0,37,29,25,1,3,53,22.68
+25,CS,Computer Science,Mansoura University,synthetic,Faculty of Computers and Information,Bachelor,146,56,158.0,40,34,24,1,9,132,19.30
+26,IS,Information Systems,Mansoura University,synthetic,Faculty of Computers and Information,Bachelor,140,54,152.0,39,33,28,5,6,133,13.79
+27,IT,Information Technology,Mansoura University,synthetic,Faculty of Computers and Information,Bachelor,137,54,152.0,37,31,27,4,8,142,16.82
+28,AI,Artificial Intelligence,Mansoura University,synthetic,Faculty of Computers and Information,Bachelor,139,55,154.0,37,32,29,2,2,46,21.13
+29,CS,Computer Science,Zagazig University,synthetic,Faculty of Computers and Information,Bachelor,146,58,164.0,39,34,28,1,10,140,17.88
+30,IS,Information Systems,Zagazig University,synthetic,Faculty of Computers and Information,Bachelor,140,55,155.0,40,32,27,4,7,138,13.93
+31,IT,Information Technology,Zagazig University,synthetic,Faculty of Computers and Information,Bachelor,140,56,158.0,38,32,31,5,7,139,16.26
+32,CS,Computer Science,Benha University,synthetic,Faculty of Computers and Information,Bachelor,143,57,161.0,39,33,32,0,6,72,26.30
+33,IS,Information Systems,Benha University,synthetic,Faculty of Computers and Information,Bachelor,140,55,155.0,39,34,32,4,7,129,15.37
+34,IT,Information Technology,Benha University,synthetic,Faculty of Computers and Information,Bachelor,134,52,146.0,39,30,32,2,10,133,17.59
+35,AI,Artificial Intelligence,Benha University,synthetic,Faculty of Computers and Information,Bachelor,136,55,154.0,36,32,29,2,3,64,24.93
+36,CS,Computer Science,Fayoum University,synthetic,Faculty of Computers and Information,Bachelor,137,54,152.0,36,32,28,1,7,117,21.34
+37,IS,Information Systems,Fayoum University,synthetic,Faculty of Computers and Information,Bachelor,146,56,158.0,42,34,28,4,5,118,13.50
+38,IT,Information Technology,Fayoum University,synthetic,Faculty of Computers and Information,Bachelor,134,54,152.0,36,32,28,2,9,135,18.22
+39,CS,Computer Science,Beni-Suef University,synthetic,Faculty of Computers and Information,Bachelor,143,57,161.0,39,33,30,2,8,131,18.86
+40,IS,Information Systems,Beni-Suef University,synthetic,Faculty of Computers and Information,Bachelor,140,55,155.0,39,30,35,4,7,131,15.15
+41,IT,Information Technology,Beni-Suef University,synthetic,Faculty of Computers and Information,Bachelor,143,57,161.0,38,31,33,4,6,126,17.37
+42,AI,Artificial Intelligence,Beni-Suef University,synthetic,Faculty of Computers and Information,Bachelor,139,55,154.0,37,31,30,2,3,63,23.86
+43,CS,Computer Science,Minia University,synthetic,Faculty of Computers and Information,Bachelor,137,55,155.0,40,35,27,1,9,128,19.46
+44,IS,Information Systems,Minia University,synthetic,Faculty of Computers and Information,Bachelor,143,55,155.0,38,36,29,3,8,131,13.92
+45,IT,Information Technology,Minia University,synthetic,Faculty of Computers and Information,Bachelor,137,54,152.0,36,29,27,2,9,137,17.91
+46,CS,Computer Science,Sohag University,synthetic,Faculty of Computers and Information,Bachelor,140,54,152.0,40,30,28,0,8,122,17.72
+47,IS,Information Systems,Sohag University,synthetic,Faculty of Computers and Information,Bachelor,137,54,152.0,38,35,27,5,7,139,14.75
+48,IT,Information Technology,Sohag University,synthetic,Faculty of Computers and Information,Bachelor,140,56,158.0,37,32,31,4,7,128,17.12
+49,CS,Computer Science,South Valley University,synthetic,Faculty of Computers and Information,Bachelor,143,57,161.0,39,32,28,0,8,110,19.83
+50,IS,Information Systems,South Valley University,synthetic,Faculty of Computers and Information,Bachelor,146,57,161.0,39,35,33,4,5,123,14.07
+51,IT,Information Technology,South Valley University,synthetic,Faculty of Computers and Information,Bachelor,143,57,161.0,38,31,32,3,8,132,17.92
+52,CS,Computer Science,Kafr El-Sheikh University,synthetic,Faculty of Computers and Information,Bachelor,137,53,149.0,38,28,25,0,7,100,21.60
+53,IS,Information Systems,Kafr El-Sheikh University,synthetic,Faculty of Computers and Information,Bachelor,137,54,152.0,38,33,29,4,5,122,13.91
+54,IT,Information Technology,Kafr El-Sheikh University,synthetic,Faculty of Computers and Information,Bachelor,134,52,146.0,36,30,28,3,8,133,17.47

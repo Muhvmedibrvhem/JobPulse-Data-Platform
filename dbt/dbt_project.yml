@@ -1,0 +1,15 @@
+name: jobpulse
+version: "1.0.0"
+config-version: 2
+profile: jobpulse
+
+model-paths: ["models"]
+test-paths: ["tests"]
+
+
+# The semantic layer: views in schema "mart" of jobpulse_dwh.   dbt run --target dwh --select tag:mart
+models:
+  jobpulse:
+    mart:
+      +materialized: view
+      +tags: [mart]

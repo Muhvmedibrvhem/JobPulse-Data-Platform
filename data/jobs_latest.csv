@@ -1,0 +1,623 @@
+﻿title,link,company,company_link,location,posted,logo,badges,exp_level,years_exp,tags,search_query,scraped_at,run_id,posted_at,expires_at,vacancies,applicants,min_exp,max_exp,career_level,education_level,salary_hidden,salary_min,salary_max,salary_currency,salary_period,job_categories,skills,work_types,workplace,description,responsibilities,requirements,requirements_list
+Lead Backend Engineer – Core Ledger & Payments,https://wuzzuf.net/jobs/p/eyysvjcsz3bc-lead-backend-engineer-core-ledger-payments-enwan-cairo-egypt,Enwan,https://wuzzuf.net/jobs/careers/Enwan-Saudi-Arabia-40210,Egypt | Cairo | Downtown,3 days ago,https://images.wuzzuf-data.net/files/company_logo/Enwan-Egypt-40210-1600009137.png?height=90&width=90,Full Time | On-site,Experienced,4 - 7 Yrs of Exp,IT/Software Development | Analyst/Research | Engineering - Telecom/Technology | transaction ledger | Automated Reconciliation | Asset Ownership Ledger | Payment Integration | AI-Assisted Software Engineering | Production AI Integration,software engineer,2026-12-10T10:55:57,20261210-105551,2026-12-07T11:19:12,2027-02-05T11:19:12,7,268,4,7,Experienced,Not Specified,True,,,,,IT/Software Development | Analyst/Research | Engineering - Telecom/Technology,transaction ledger | Automated Reconciliation | Asset Ownership Ledger | Payment Integration | AI-Assisted Software Engineering | Production AI Integration,Full Time,On-site,"We’re looking for a hands-on backend engineering lead to design and build the core of an asset trading platform. You’ll lead the development of an auditable ledger that links financial transactions to changes in asset ownership.
+Responsibilities
+• Design and implement the transaction and ownership ledger, linking purchases and sales to ownership changes and financial settlements.
+• Lead integrations with payment gateways, payout providers, and ERP systems. Automate transaction reconciliation and build workflows to detect and resolve discrepancies.
+• Lead backend development, testing, and delivery. Maintain transactional consistency and prevent duplicate processing and duplicate ledger postings.
+• Design AI-powered features to detect anomalies or suggest reconciliation matches. Apply deterministic rules to ledger postings and ownership changes, and maintain an audit trail of model recommendations and final decisions.",,"• Required — AI-assisted engineering. Demonstrated ability to use AI tools effectively across requirements analysis, system design, coding, testing, and code review.
+• Required — AI output verification. Ability to test, audit, and correct AI-generated work before approving it, especially in transaction processing, ledger postings, and reconciliation.
+• Required — production AI experience. Documented experience building or integrating an AI feature deployed in a financial or transaction-processing system, including measuring its performance and monitoring output quality in production.
+• At least five years of backend engineering experience, including team leadership and hands-on development.
+• Experience building and launching financial transaction or payment systems, implementing a transaction or ownership ledger in production, integrating payment services, and automating transaction reconciliation.
+• Strong knowledge of relational databases and API design.
+Screening Criteria
+• Walk us through a transaction you built that linked a payment to an ownership change. Explain how you handled a reconciliation discrepancy or partial failure.
+• Give an example of using AI to complete an engineering task. Explain what the tool produced, how you verified it, and what you corrected before approving it.
+• Describe an AI feature you shipped to production. Explain your role, the metrics you tracked, and a failure you diagnosed and addressed.","• Required — AI-assisted engineering. Demonstrated ability to use AI tools effectively across requirements analysis, system design, coding, testing, and code review.• Required — AI output verification. Ability to test, audit, and correct AI-generated work before approving it, especially in transaction processing, ledger postings, and reconciliation.• Required — production AI experience. Documented experience building or integrating an AI feature deployed in a financial or transaction-processing system, including measuring its performance and monitoring output quality in production.• At least five years of backend engineering experience, including team leadership and hands-on development.• Experience building and launching financial transaction or payment systems, implementing a transaction or ownership ledger in production, integrating payment services, and automating transaction reconciliation.• Strong knowledge of relational databases and API design.Screening Criteria• Walk us through a transaction you built that linked a payment to an ownership change. Explain how you handled a reconciliation discrepancy or partial failure.• Give an example of using AI to complete an engineering task. Explain what the tool produced, how you verified it, and what you corrected before approving it.• Describe an AI feature you shipped to production. Explain your role, the metrics you tracked, and a failure you diagnosed and addressed."
+.NET Full Stack Technical Lead,https://wuzzuf.net/jobs/p/qw0ssma1m7ti-net-full-stack-technical-lead-sure-international-technology-cairo-egypt,SURE International Technology,https://wuzzuf.net/jobs/careers/SURE-International-Egypt-21250,Egypt | Cairo | Nasr City,2 days ago,https://images.wuzzuf-data.net/files/company_logo/SURE-International-Technology-Egypt-21250-1516284267.jpg?height=90&width=90,Full Time | Hybrid,Experienced,10 - 13 Yrs of Exp,IT/Software Development | .net teamlead | .net team lead | dotnet teamlead | dot net teamlead | .Net | Software Development | Computer Science | Information Technology (IT) | ASP.NET Core,full stack developer,2026-12-10T10:56:25,20261210-105551,2026-12-08T10:39:54,2027-02-06T10:39:54,1,85,10,13,Experienced,Not Specified,True,,,,,IT/Software Development,.net teamlead | .net team lead | dotnet teamlead | dot net teamlead | .Net | Software Development | Computer Science | Information Technology (IT) | ASP.NET Core | System Architecture | Team Leadership | Agile Methodologies | dot net team lead | full stack | full stack lead,Full Time,Hybrid,"Lead and inspire
+a team of developers to deliver scalable, high-quality applications.
+Drive the
+System Architecture
+and technical strategy for complex .Net projects.
+Foster a culture of
+continuous improvement
+through code reviews and technical mentorship.
+Collaborate with cross-functional teams to translate business requirements into
+powerful technical solutions
+.
+Ensure the seamless delivery of projects within an
+Agile environment
+.
+Team & Culture:
+Join a team where
+Information Technology
+is at the heart of everything we do. We offer a
+Hybrid workplace
+that values your autonomy while providing a collaborative environment in our Cairo hub. This is your chance to make a
+significant impact
+in a role that offers immense growth opportunities and the chance to work with the latest frameworks in the .Net ecosystem.","Lead and inspirea team of developers to deliver scalable, high-quality applications. | Drive theSystem Architectureand technical strategy for complex .Net projects. | Foster a culture ofcontinuous improvementthrough code reviews and technical mentorship. | Collaborate with cross-functional teams to translate business requirements intopowerful technical solutions. | Ensure the seamless delivery of projects within anAgile environment.","• Bachelor's degree in Computer Science, Software Engineering, Information Systems or a related
+field.
+• 10+ years of professional software development, mainly on the Microsoft .NET stack.
+• 5+ years leading development teams as Technical Lead, Team Lead or equivalent, with direct
+responsibility for delivery.
+• Delivered at least 3 enterprise-scale web applications from design to production as the technical
+lead.
+• Proven work on projects for government entities, including their approval, documentation and
+acceptance processes.
+• Direct client-facing experience: workshops, solution presentations and technical sign-offs.
+Preferred:
+• Master's degree in a related field.
+• Experience in the Egyptian government sector, including work with entities such as ministries,
+authorities and centers.",
+Senior Oracle Developer,https://wuzzuf.net/jobs/p/ogd2aonvwex3-senior-oracle-developer-bavaria-egypt-cairo-egypt,Bavaria Egypt,https://wuzzuf.net/jobs/careers/Bavaria-Egypt-Egypt-29995,Egypt | Cairo | Nozha,4 days ago,https://images.wuzzuf-data.net/files/company_logo/Bavaria-Egypt-Egypt-29995-1612179858.png?height=90&width=90,Full Time | On-site,Experienced,3 - 7 Yrs of Exp,Business Development | IT/Software Development | Engineering - Telecom/Technology | Computer Science | Information Technology (IT) | Oracle | Software Development | Software Engineering | .Net | Computer Engineering,web developer,2026-12-10T10:56:50,20261210-105551,2026-12-06T12:36:51,2027-02-04T12:36:51,1,85,3,7,Experienced,Bachelor's Degree,True,,,,,Business Development | IT/Software Development | Engineering - Telecom/Technology,Computer Science | Information Technology (IT) | Oracle | Software Development | Software Engineering | .Net | Computer Engineering | Engineering | Java | PHP | SQL | Web Development,Full Time,On-site,"1. Job Information
+Job Title:
+Senior Oracle Developer
+Department:
+IT Department
+Reports To:
+IT Director
+2. Job Purpose
+Lead the development, enhancement, maintenance, and modernization of the Group's Oracle-based applications and reporting solutions. Transform business and operational data into accurate, meaningful information that supports management decision-making and business operations.
+The role focuses on developing and optimizing Oracle applications, supporting manufacturing and business processes, and contributing to the migration and modernization of legacy Oracle systems to newer versions and technologies, while ensuring system reliability, data integrity, and business continuity.
+3. Key Duties and Responsibilities
+A. Oracle Application and Report Development
+Plan, design, and develop Oracle reports and applications using the relevant Oracle development tools, based on business users' requirements.
+Analyze employees' and department managers' reporting needs and translate them into clear technical specifications and report designs.
+Develop and maintain database objects, stored procedures, functions, packages, triggers, and other Oracle components.
+Modify and enhance existing Oracle programs and reports to meet changing business and operational requirements.
+Prepare and deliver accurate reports to department managers within agreed deadlines.
+Ensure that developed reports and applications provide reliable information to support business operations and management decisions.
+B. Oracle System Modernization and Migration
+Participate in planning and executing Oracle database and application upgrades, migrations, and modernization projects from legacy versions to newer Oracle technologies.
+Assess existing Oracle applications and identify opportunities to improve system architecture, functionality, performance, and reliability.
+Support the transition of legacy Oracle applications and databases to updated versions while maintaining data integrity and business continuity.
+Perform technical assessments, compatibility checks, and data validation throughout migration and upgrade activities.
+Identify potential technical risks and recommend appropriate solutions to ensure successful implementation.
+Maintain technical documentation covering system changes, development activities, and migration procedures.
+C. Database Development and Performance Optimization
+Design, develop, maintain, and optimize Oracle databases and related application components.
+Write and optimize SQL queries and PL/SQL programs to support business applications, data processing, and reporting requirements.
+Monitor database and application performance, identify technical bottlenecks, and implement improvements.
+Troubleshoot complex database and application issues and provide sustainable technical solutions.
+Support database integrity, reliability, availability, and security in coordination with the relevant Information Systems teams.
+D. Systems Integration and Reporting
+Coordinate report development and system-related activities with Oracle management team.
+Develop and maintain interfaces and integrations between Oracle applications and other business systems.
+Ensure accurate and consistent data exchange across different modules and applications.
+Develop and maintain reports and data extracts that support operational monitoring and management requirements.
+Validate report outputs and data accuracy before delivery or deployment.
+E. Work Planning and Stakeholder Coordination
+Receive work assignments from the Head of Information Systems Quality Assurance and provide updates on their progress and completion status.
+Coordinate development activities with the relevant Oracle operations and technical teams.
+Communicate with business users to understand their requirements, clarify specifications, and ensure that delivered solutions meet their needs.
+Work with colleagues from different departments, nationalities, and geographic locations, taking their operational requirements into consideration.
+Coordinate with external vendors and implementation partners when required for development, integration, or migration projects.
+Perform other related duties as assigned by the direct manager.","Job Title:Senior Oracle Developer | Department:IT Department | Reports To:IT Director | Plan, design, and develop Oracle reports and applications using the relevant Oracle development tools, based on business users' requirements. | Analyze employees' and department managers' reporting needs and translate them into clear technical specifications and report designs. | Develop and maintain database objects, stored procedures, functions, packages, triggers, and other Oracle components. | Modify and enhance existing Oracle programs and reports to meet changing business and operational requirements. | Prepare and deliver accurate reports to department managers within agreed deadlines. | Ensure that developed reports and applications provide reliable information to support business operations and management decisions. | Participate in planning and executing Oracle database and application upgrades, migrations, and modernization projects from legacy versions to newer Oracle technologies. | Assess existing Oracle applications and identify opportunities to improve system architecture, functionality, performance, and reliability. | Support the transition of legacy Oracle applications and databases to updated versions while maintaining data integrity and business continuity. | Perform technical assessments, compatibility checks, and data validation throughout migration and upgrade activities. | Identify potential technical risks and recommend appropriate solutions to ensure successful implementation. | Maintain technical documentation covering system changes, development activities, and migration procedures. | Design, develop, maintain, and optimize Oracle databases and related application components. | Write and optimize SQL queries and PL/SQL programs to support business applications, data processing, and reporting requirements. | Monitor database and application performance, identify technical bottlenecks, and implement improvements. | Troubleshoot complex database and application issues and provide sustainable technical solutions. | Support database integrity, reliability, availability, and security in coordination with the relevant Information Systems teams. | Coordinate report development and system-related activities with Oracle management team. | Develop and maintain interfaces and integrations between Oracle applications and other business systems. | Ensure accurate and consistent data exchange across different modules and applications. | Develop and maintain reports and data extracts that support operational monitoring and management requirements. | Validate report outputs and data accuracy before delivery or deployment. | Receive work assignments from the Head of Information Systems Quality Assurance and provide updates on their progress and completion status. | Coordinate development activities with the relevant Oracle operations and technical teams. | Communicate with business users to understand their requirements, clarify specifications, and ensure that delivered solutions meet their needs. | Work with colleagues from different departments, nationalities, and geographic locations, taking their operational requirements into consideration. | Coordinate with external vendors and implementation partners when required for development, integration, or migration projects. | Perform other related duties as assigned by the direct manager.","Qualifications and Experience
+Qualifications and Experience
+Bachelor's degree in computer science, Information Systems, Computer Engineering, or a related discipline.
+Certification:
+Oracle Certified Professional – Internet Application Developer 9i - Mandatory.
+Java Certified Developer - Preferable.
+MCSD - Preferable.
+Minimum of seven years of relevant professional experience in Oracle development and database programming.
+At least three years of hands-on experience in Oracle application development and reporting.
+Proven experience developing, maintaining, and upgrading Oracle applications across different versions.
+Technical Knowledge and Skills
+Strong proficiency in SQL and PL/SQL programming.
+Hands-on experience with Oracle database development and application architecture.
+Oracle Forms Developer 6/6i/9i.
+Oracle Reports / Graphics Developer 6/6i/9i.
+Web Development Tools such as Jdeveloper and Macromedia Dreamweaver.
+Experience with Oracle development tools, including Oracle Forms and Reports, where applicable.
+Oracle Development for Oracle Apps 11i.
+Oracle Apps System administration.
+Oracle Workflow maintaining and development.
+Knowledge of any of JSP, PHP,
+ASP.NET
+, XML.
+Knowledge of Oracle database upgrades, migration methodologies, and version compatibility.
+Knowledge of database performance tuning, query optimization, and troubleshooting.
+Understanding of APIs, interfaces, and system integration concepts.
+Experience in data migration, validation, and reconciliation.","Bachelor's degree in computer science, Information Systems, Computer Engineering, or a related discipline. | Certification:Oracle Certified Professional – Internet Application Developer 9i - Mandatory.Java Certified Developer - Preferable.MCSD - Preferable. | Oracle Certified Professional – Internet Application Developer 9i - Mandatory. | Java Certified Developer - Preferable. | MCSD - Preferable. | Minimum of seven years of relevant professional experience in Oracle development and database programming. | At least three years of hands-on experience in Oracle application development and reporting. | Proven experience developing, maintaining, and upgrading Oracle applications across different versions. | Strong proficiency in SQL and PL/SQL programming. | Hands-on experience with Oracle database development and application architecture.Oracle Forms Developer 6/6i/9i.Oracle Reports / Graphics Developer 6/6i/9i.Web Development Tools such as Jdeveloper and Macromedia Dreamweaver. | Oracle Forms Developer 6/6i/9i. | Oracle Reports / Graphics Developer 6/6i/9i. | Web Development Tools such as Jdeveloper and Macromedia Dreamweaver. | Experience with Oracle development tools, including Oracle Forms and Reports, where applicable.Oracle Development for Oracle Apps 11i.Oracle Apps System administration.Oracle Workflow maintaining and development.Knowledge of any of JSP, PHP,ASP.NET, XML. | Oracle Development for Oracle Apps 11i. | Oracle Apps System administration. | Oracle Workflow maintaining and development. | Knowledge of any of JSP, PHP,ASP.NET, XML. | Knowledge of Oracle database upgrades, migration methodologies, and version compatibility. | Knowledge of database performance tuning, query optimization, and troubleshooting. | Understanding of APIs, interfaces, and system integration concepts. | Experience in data migration, validation, and reconciliation."
+Middle Azure Cloud Engineer,https://wuzzuf.net/jobs/p/uhellkdfpmv4-middle-azure-cloud-engineer-vertex-technologies-cairo-egypt,Vertex Technologies,https://wuzzuf.net/jobs/careers/Vertex-Tech-Egypt-139038,Egypt | Cairo,6 days ago,https://images.wuzzuf-data.net/files/company_logo/197068336469664ad99a692.png?height=90&width=90,Full Time | On-site,Experienced,2 - 3 Yrs of Exp,IT/Software Development | DevOps | Microsoft Azure | Web Functions | Web Apps | MSSQL | Git | Jenkins | Linux OS | PowerShell,web developer,2026-12-10T10:56:57,20261210-105551,2026-12-04T18:23:33,2027-02-02T18:23:33,1,92,2,3,Experienced,Bachelor's Degree,True,,,,,IT/Software Development,DevOps | Microsoft Azure | Web Functions | Web Apps | MSSQL | Git | Jenkins | Linux OS | PowerShell,Full Time,On-site,"Responsibilities:
+Automate and provision Azure infrastructures using Bicep and PowerShell.
+Develop and support CI/CD using Azure DevOps.
+Maintain developers and qa team solving infrastructure and configuration problems.
+Handling infrastructure or automation issues in different environments.
+Follow corporate security and regulation rules and practices.
+Propose and design new features and improvements to improve process.
+Help and mentor junior team members
+What we offer:
+Stable long-term cooperation and a competitive salary paid in USD.
+Private medical insurance after the probation period.
+An AI-first engineering environment where modern AI coding tools are part of the everyday workflow.
+A fast, well-structured onboarding process with a dedicated mentor.
+A clear career development path, with growth toward Tech Lead or Architect, and access to learning programs.
+Paid vacation, national public holidays, and support during religious celebrations.
+A modern, comfortable office in Smart Village, at the heart of Cairo’s tech ecosystem.
+A welcoming corporate culture, team support, and respectful communication.","Automate and provision Azure infrastructures using Bicep and PowerShell. | Develop and support CI/CD using Azure DevOps. | Maintain developers and qa team solving infrastructure and configuration problems. | Handling infrastructure or automation issues in different environments. | Follow corporate security and regulation rules and practices. | Propose and design new features and improvements to improve process. | Help and mentor junior team members | Stable long-term cooperation and a competitive salary paid in USD. | Private medical insurance after the probation period. | An AI-first engineering environment where modern AI coding tools are part of the everyday workflow. | A fast, well-structured onboarding process with a dedicated mentor. | A clear career development path, with growth toward Tech Lead or Architect, and access to learning programs. | Paid vacation, national public holidays, and support during religious celebrations. | A modern, comfortable office in Smart Village, at the heart of Cairo’s tech ecosystem. | A welcoming corporate culture, team support, and respectful communication.","2-3 years of hands-on experience and daily practice in the work with Azure Cloud and it's services: Azure Account management, VM’s, Web Functions, Web Apps, Azure Networking, MSSQL, Azure DevOps, Blob, Disk, Storage account, etc.
+DevOps tools: Azure DevOps, Git, Jenkins, TeamCity.
+Operational systems: Understanding of Linux OS management principles, applications. setup/configuration, processes, management, troubleshooting.
+Web: understanding of web apps deployment principles.
+Databases: understanding of database administration.
+Networking: understanding of networking principles; Azure network security concepts.
+Scripting languages: PowerShell.
+Experience troubleshooting and resolving problems in different environments.
+Knowledge of English at the Intermediate level.
+Will be a plus:
+Familiarity with other clouds like AWS, GCP.
+Practical knowledge of Linux and Windows OS.
+Experience with setting up CI/CD pipelines for building, deployment, and testing the code.
+Experience with Microservices deployment and release management.","2-3 years of hands-on experience and daily practice in the work with Azure Cloud and it's services: Azure Account management, VM’s, Web Functions, Web Apps, Azure Networking, MSSQL, Azure DevOps, Blob, Disk, Storage account, etc. | DevOps tools: Azure DevOps, Git, Jenkins, TeamCity. | Operational systems: Understanding of Linux OS management principles, applications. setup/configuration, processes, management, troubleshooting. | Web: understanding of web apps deployment principles. | Databases: understanding of database administration. | Networking: understanding of networking principles; Azure network security concepts. | Scripting languages: PowerShell. | Experience troubleshooting and resolving problems in different environments. | Knowledge of English at the Intermediate level. | Familiarity with other clouds like AWS, GCP. | Practical knowledge of Linux and Windows OS. | Experience with setting up CI/CD pipelines for building, deployment, and testing the code. | Experience with Microservices deployment and release management."
+Senior Azure Cloud Engineer,https://wuzzuf.net/jobs/p/cascuufpdv3w-senior-azure-cloud-engineer-vertex-technologies-cairo-egypt,Vertex Technologies,https://wuzzuf.net/jobs/careers/Vertex-Tech-Egypt-139038,Egypt | Cairo,6 days ago,https://images.wuzzuf-data.net/files/company_logo/197068336469664ad99a692.png?height=90&width=90,Full Time | On-site,Experienced,4+ Yrs of Exp,IT/Software Development | DevOps | Microsoft Azure | Web Functions | Web Apps | MSSQL | Git | Jenkins | Linux OS | PowerShell,web developer,2026-12-10T10:56:57,20261210-105551,2026-12-04T17:50:55,2027-02-02T17:50:55,1,14,4,,Experienced,Bachelor's Degree,True,,,,,IT/Software Development,DevOps | Microsoft Azure | Web Functions | Web Apps | MSSQL | Git | Jenkins | Linux OS | PowerShell,Full Time,On-site,"Responsibilities:
+Automate and provision Azure infrastructures using Bicep and PowerShell.
+Develop and support CI/CD using Azure DevOps.
+Maintain developers and QA team solving infrastructure and configuration problems.
+Handling infrastructure or automation issues in different environments.
+Follow corporate security and regulation rules and practices.
+Design and propose architectures and approaches for new features and projects.
+Guide other team members to handle complex tasks.
+Help and mentor DevOps team members.
+What we offer:
+Stable long-term cooperation and a competitive salary paid in USD.
+Private medical insurance after the probation period.
+An AI-first engineering environment where modern AI coding tools are part of the everyday workflow.
+A fast, well-structured onboarding process with a dedicated mentor.
+A clear career development path, with growth toward Tech Lead or Architect, and access to learning programs.
+Paid vacation, national public holidays, and support during religious celebrations.
+A modern, comfortable office in Smart Village, at the heart of Cairo’s tech ecosystem.
+A welcoming corporate culture, team support, and respectful communication.","Automate and provision Azure infrastructures using Bicep and PowerShell. | Develop and support CI/CD using Azure DevOps. | Maintain developers and QA team solving infrastructure and configuration problems. | Handling infrastructure or automation issues in different environments. | Follow corporate security and regulation rules and practices. | Design and propose architectures and approaches for new features and projects. | Guide other team members to handle complex tasks. | Help and mentor DevOps team members. | Stable long-term cooperation and a competitive salary paid in USD. | Private medical insurance after the probation period. | An AI-first engineering environment where modern AI coding tools are part of the everyday workflow. | A fast, well-structured onboarding process with a dedicated mentor. | A clear career development path, with growth toward Tech Lead or Architect, and access to learning programs. | Paid vacation, national public holidays, and support during religious celebrations. | A modern, comfortable office in Smart Village, at the heart of Cairo’s tech ecosystem. | A welcoming corporate culture, team support, and respectful communication.","At least 4 years of commercial experience as a DevOps Engineer, including at least 2 years of hands-on experience with Azure
+Cloud: Azure Account management, VM’s, Web Functions, Web Apps, Azure Networking, MSSQL, Azure DevOps, Blob, Disk, Storage account, other Azure services
+DevOps tools: Azure DevOps, Git, Jenkins, TeamCity
+Operational systems: Understanding of Linux OS management principles, applications setup/configuration, processes, management, troubleshooting
+Web: understanding of web apps deployment principles
+Databases: understanding of database administration
+Networking: understanding of networking principles; Azure network security concepts
+Scripting languages: PowerShell
+Strong troubleshooting skills
+Experience design, prove and implement architecture solutions
+Experience mentor DevOps team members
+Knowledge of English at the Upper-Intermediate level
+Will be a plus:
+Advanced knowledge of Linux OS
+AWS or GCP
+Experience working with other CI/CD tools
+Orchestration and containerization: Docker, k8s
+Experience with Microservices deployment and release management","At least 4 years of commercial experience as a DevOps Engineer, including at least 2 years of hands-on experience with Azure | Cloud: Azure Account management, VM’s, Web Functions, Web Apps, Azure Networking, MSSQL, Azure DevOps, Blob, Disk, Storage account, other Azure services | DevOps tools: Azure DevOps, Git, Jenkins, TeamCity | Operational systems: Understanding of Linux OS management principles, applications setup/configuration, processes, management, troubleshooting | Web: understanding of web apps deployment principles | Databases: understanding of database administration | Networking: understanding of networking principles; Azure network security concepts | Scripting languages: PowerShell | Strong troubleshooting skills | Experience design, prove and implement architecture solutions | Experience mentor DevOps team members | Knowledge of English at the Upper-Intermediate level | Advanced knowledge of Linux OS | AWS or GCP | Experience working with other CI/CD tools | Orchestration and containerization: Docker, k8s | Experience with Microservices deployment and release management"
+Senior Cloud Security Engineer,https://wuzzuf.net/jobs/p/zupfalfhgbex-senior-cloud-security-engineer-boutiqaat-cairo-egypt,Boutiqaat,https://wuzzuf.net/jobs/careers/Alsahab Global-Egypt-86243,Egypt | Cairo | Heliopolis,2 days ago,https://images.wuzzuf-data.net/files/company_logo/Waseet-net-Egypt-86243-1700041600.jpeg?height=90&width=90,Full Time | On-site,Experienced,5+ Yrs of Exp,IT/Software Development | Engineering - Telecom/Technology | Cloud | Cloud Security | Security | Computer Engineering | Information Technology (IT) | Azure | AWS | Computer Science,python developer,2026-12-10T10:57:09,20261210-105551,2026-12-08T18:48:50,2027-02-06T18:48:50,1,13,5,,Experienced,Bachelor's Degree,True,,,,,IT/Software Development | Engineering - Telecom/Technology,Cloud | Cloud Security | Security | Computer Engineering | Information Technology (IT) | Azure | AWS | Computer Science | Engineering | Network Security | Python | Troubleshooting,Full Time,On-site,"About the Role
+Boutiqaat is looking for an experienced
+Senior Cloud Security Engineer
+to strengthen and secure our cloud infrastructure, with a primary focus on AWS and practical experience in Azure security and identity management.
+The ideal candidate will be responsible for implementing cloud security controls, managing access governance, identifying vulnerabilities and misconfigurations, and ensuring the protection of our cloud infrastructure, applications, and business data.
+Key Responsibilities
+Assess and strengthen security across AWS accounts, workloads, networks, storage, and databases.
+Implement AWS security baselines, organizational guardrails, and Service Control Policies (SCPs).
+Review and secure Azure subscriptions, resource configurations, networking, and access controls.
+Manage AWS IAM and Microsoft Entra ID, including roles, policies, federation, and privileged access.
+Implement least-privilege access, MFA, conditional access, and privileged identity management.
+Monitor cloud environments, identify vulnerabilities and misconfigurations, and implement corrective actions.
+Investigate and remediate security findings using CSPM/CNAPP tools.
+Support cloud security incident investigations, containment, and recovery.
+Review Infrastructure as Code (IaC) templates and deployment configurations to identify security risks.
+Support container and workload security and secure infrastructure deployments.
+Automate cloud security checks and maintain technical documentation and audit evidence.
+Collaborate with infrastructure, development, and security operations teams.","Assess and strengthen security across AWS accounts, workloads, networks, storage, and databases. | Implement AWS security baselines, organizational guardrails, and Service Control Policies (SCPs). | Review and secure Azure subscriptions, resource configurations, networking, and access controls. | Manage AWS IAM and Microsoft Entra ID, including roles, policies, federation, and privileged access. | Implement least-privilege access, MFA, conditional access, and privileged identity management. | Monitor cloud environments, identify vulnerabilities and misconfigurations, and implement corrective actions. | Investigate and remediate security findings using CSPM/CNAPP tools. | Support cloud security incident investigations, containment, and recovery. | Review Infrastructure as Code (IaC) templates and deployment configurations to identify security risks. | Support container and workload security and secure infrastructure deployments. | Automate cloud security checks and maintain technical documentation and audit evidence. | Collaborate with infrastructure, development, and security operations teams.","Job Requirements
+Bachelor's degree in Cybersecurity, Computer Science, Information Technology, Computer Engineering, or a related field.
+Minimum
+5 years of relevant experience
+in cloud infrastructure or cybersecurity.
+Strong hands-on experience in AWS Cloud Security, AWS IAM, and AWS Organizations.
+Practical experience with Azure security configurations and Microsoft Entra ID.
+Solid understanding of AWS security services, SCPs, network security, encryption, and logging.
+Experience with CSPM/CNAPP solutions and cloud security monitoring tools.
+Knowledge of RBAC, SSO, federation, MFA, and Privileged Access Management (PAM).
+Scripting experience using Python, PowerShell, or similar languages.
+Experience with Infrastructure as Code (IaC) and automated security configurations.
+Strong troubleshooting, analytical, and problem-solving skills.
+Relevant AWS, Azure, or identity security certifications are preferred.
+Experience in e-commerce or high-availability customer-facing platforms is a plus.
+Fluent in English and Arabic.","Bachelor's degree in Cybersecurity, Computer Science, Information Technology, Computer Engineering, or a related field. | Minimum5 years of relevant experiencein cloud infrastructure or cybersecurity. | Strong hands-on experience in AWS Cloud Security, AWS IAM, and AWS Organizations. | Practical experience with Azure security configurations and Microsoft Entra ID. | Solid understanding of AWS security services, SCPs, network security, encryption, and logging. | Experience with CSPM/CNAPP solutions and cloud security monitoring tools. | Knowledge of RBAC, SSO, federation, MFA, and Privileged Access Management (PAM). | Scripting experience using Python, PowerShell, or similar languages. | Experience with Infrastructure as Code (IaC) and automated security configurations. | Strong troubleshooting, analytical, and problem-solving skills. | Relevant AWS, Azure, or identity security certifications are preferred. | Experience in e-commerce or high-availability customer-facing platforms is a plus. | Fluent in English and Arabic."
+Data Analyst,https://wuzzuf.net/jobs/p/2myuhwarbaml-data-analyst-investment-company-for-dairy-products-giza-egypt,Investment Company For Dairy Products,https://wuzzuf.net/jobs/careers/Investment-Company-For-Dairy-Products-Egypt-26678,Egypt | Giza | Haram,40 minutes ago,https://images.wuzzuf-data.net/files/company_logo/194225576366b0a92b92493.jpeg?height=90&width=90,Full Time | On-site,Experienced,2 - 5 Yrs of Exp,Analyst/Research | Analysis | Data Analysis,data analyst,2026-12-10T10:57:50,20261210-105551,2026-12-10T10:17:27,2027-02-08T10:17:27,1,73,2,5,Experienced,Bachelor's Degree,True,,,,,Analyst/Research,Analysis | Data Analysis,Full Time,On-site,"Collect, organize, clean, and analyze data using Microsoft Excel.
+Prepare daily, weekly, and monthly reports.
+Create and maintain Excel spreadsheets and data reports.
+Analyze data to identify trends, patterns, and inconsistencies.
+Ensure data accuracy and maintain data quality.
+Use Excel formulas to extract, summarize, and analyze information efficiently.","Collect, organize, clean, and analyze data using Microsoft Excel. | Prepare daily, weekly, and monthly reports. | Create and maintain Excel spreadsheets and data reports. | Analyze data to identify trends, patterns, and inconsistencies. | Ensure data accuracy and maintain data quality. | Use Excel formulas to extract, summarize, and analyze information efficiently.","Excellent command of Microsoft Excel.
+Strong practical knowledge of VLOOKUP, XLOOKUP, INDEX & MATCH, SUMIF, and COUNTIFS.
+Good data analysis and reporting skills.
+High attention to detail and accuracy.
+Ability to handle and organize large datasets.","Excellent command of Microsoft Excel. | Strong practical knowledge of VLOOKUP, XLOOKUP, INDEX & MATCH, SUMIF, and COUNTIFS. | Good data analysis and reporting skills. | High attention to detail and accuracy. | Ability to handle and organize large datasets."
+Business Analyst,https://wuzzuf.net/jobs/p/7badacwvzts9-business-analyst-mts-it-cairo-egypt,MTS-IT,https://wuzzuf.net/jobs/careers/MTS-IT-Egypt-13141,Egypt | Cairo | Maadi,22 hours ago,https://images.wuzzuf-data.net/files/company_logo/52558405568fe34bfb5ff0.png?height=90&width=90,Full Time | On-site,Experienced,2 - 3 Yrs of Exp,Analyst/Research | Engineering - Telecom/Technology | Analysis | Business Analysis | Computer Science | Information Technology (IT),data analyst,2026-12-10T10:57:50,20261210-105551,2026-12-09T13:11:11,2027-02-07T13:11:11,1,104,2,3,Experienced,Not Specified,False,20000,30000,EGP,Per Month,Analyst/Research | Engineering - Telecom/Technology,Analysis | Business Analysis | Computer Science | Information Technology (IT),Full Time,On-site,"MTS Enterprise is seeking an experienced Business Analyst to join its Project Management Department.
+The ideal candidate will have strong analytical and documentation skills, with experience in gathering business requirements, analyzing business processes, and translating business needs into clear functional specifications for technical teams.
+Candidates with experience in IT systems, enterprise software, or telecommunications projects are particularly encouraged to apply.
+Job Responsibilities
+Gather, analyze, and document business and functional requirements.
+Conduct stakeholder meetings and requirements-gathering workshops.
+Prepare Business Requirements Documents (BRDs), Functional Requirements Specifications (FRSs), use cases, and user stories.
+Define acceptance criteria and ensure requirements are clear and testable.
+Analyze business processes, identify gaps, and recommend improvements.
+Coordinate with Project Managers, Development, and Quality Control teams throughout the project lifecycle.
+Support requirements validation, User Acceptance Testing (UAT), and Change Request (CR) impact analysis.
+Ensure alignment between business requirements and technical solutions.",,"Bachelor's degree in Computer Science, Information Systems, Engineering, or a related field.
+2–3 years of experience in Business Analysis, preferably within IT systems or telecommunications.
+Strong experience in requirements gathering, analysis, and documentation.
+Good understanding of Software Development Life Cycle (SDLC), Agile, and Waterfall methodologies.
+Experience in business process modeling and workflow documentation.
+Understanding of system integrations, APIs, and data flows.
+Familiarity with Jira, ClickUp, Visio, Draw.io, or similar tools.
+Excellent analytical, communication, documentation, and stakeholder management skills.
+Preferred Qualifications
+Experience in telecommunications systems.
+Exposure to system integration projects.
+Experience with enterprise software platforms and business process automation.","Bachelor's degree in Computer Science, Information Systems, Engineering, or a related field. | 2–3 years of experience in Business Analysis, preferably within IT systems or telecommunications. | Strong experience in requirements gathering, analysis, and documentation. | Good understanding of Software Development Life Cycle (SDLC), Agile, and Waterfall methodologies. | Experience in business process modeling and workflow documentation. | Understanding of system integrations, APIs, and data flows. | Familiarity with Jira, ClickUp, Visio, Draw.io, or similar tools. | Excellent analytical, communication, documentation, and stakeholder management skills. | Preferred QualificationsExperience in telecommunications systems.Exposure to system integration projects.Experience with enterprise software platforms and business process automation. | Experience in telecommunications systems. | Exposure to system integration projects. | Experience with enterprise software platforms and business process automation."
+AI Data Annotator (Remote),https://wuzzuf.net/jobs/p/siqwegy5tt4e-ai-data-annotator-remote-vantrel-cairo-egypt,Vantrel,https://wuzzuf.net/jobs/careers/vantrel-egypt-151139,Egypt | Cairo | Helmeyat Alzaytoun,4 days ago,https://images.wuzzuf-data.net/files/company_logo/1396887106b1548bed232c.png?height=90&width=90,Part Time | Freelance / Project | Remote,Entry Level,0 - 3 Yrs of Exp,IT/Software Development | Analyst/Research | Data Annotation | Data Labeling | Artificial Intelligence | Computer Vision | Image Annotation | Video Annotation | Data Validation | Quality Assurance,data analyst,2026-12-10T10:58:04,20261210-105551,2026-12-06T14:00:23,2027-02-04T14:00:23,40,1041,0,3,Entry Level,Bachelor's Degree,True,,,,,IT/Software Development | Analyst/Research,Data Annotation | Data Labeling | Artificial Intelligence | Computer Vision | Image Annotation | Video Annotation | Data Validation | Quality Assurance | Attention to Detail | Computer Skills,Part Time | Freelance Project,Remote,"VANTREL is expanding its AI talent network and seeking motivated AI Data Annotators to support upcoming AI and machine learning projects.
+Key Responsibilities:
+Annotate and label images, videos, and other AI training data.
+Perform object detection, tracking, and data classification.
+Review and validate AI-generated annotations.
+Follow project-specific guidelines and quality standards.
+Collaborate with team leaders and quality assurance specialists.
+Meet assigned productivity and accuracy targets.
+What We Offer:
+Fully remote, project-based work.
+Flexible working hours depending on project requirements.
+Training and professional development opportunities.
+Opportunities to contribute to international AI projects.
+Potential for long-term collaboration and career growth.
+Selected candidates will be contacted by our HR department based on project availability.","Annotate and label images, videos, and other AI training data. | Perform object detection, tracking, and data classification. | Review and validate AI-generated annotations. | Follow project-specific guidelines and quality standards. | Collaborate with team leaders and quality assurance specialists. | Meet assigned productivity and accuracy targets. | Fully remote, project-based work. | Flexible working hours depending on project requirements. | Training and professional development opportunities. | Opportunities to contribute to international AI projects. | Potential for long-term collaboration and career growth.","Bachelor's degree students and graduates are welcome to apply.
+Good computer skills and basic English proficiency.
+Strong attention to detail and accuracy.
+A reliable internet connection and access to a computer or laptop.
+Ability to follow detailed instructions and meet deadlines.
+Ability to work independently and within a remote team.
+Previous experience in data annotation, computer vision, or AI training is preferred but not required.
+Willingness to complete project-specific assessments and training.","Bachelor's degree students and graduates are welcome to apply. | Good computer skills and basic English proficiency. | Strong attention to detail and accuracy. | A reliable internet connection and access to a computer or laptop. | Ability to follow detailed instructions and meet deadlines. | Ability to work independently and within a remote team. | Previous experience in data annotation, computer vision, or AI training is preferred but not required. | Willingness to complete project-specific assessments and training."
+Information Technology Director,https://wuzzuf.net/jobs/p/ksh5m5y9xfhh-information-technology-director-shiny-white-dental-center-cairo-egypt,Shiny White Dental Center,https://wuzzuf.net/jobs/careers/Shiny-white-dental-center-Egypt-30357,Egypt | Cairo,3 days ago,https://images.wuzzuf-data.net/files/company_logo/Shiny-White-Dental-Center-Egypt-30357-1632313003.png?height=90&width=90,Full Time | On-site,Senior Management,15+ Yrs of Exp,IT/Software Development | C-Level Executive/GM/Director | Engineering - Telecom/Technology | Computer Science | Engineering | Information Technology (IT) | Technology | Software Engineering | Infrastructure as a Service | Network Infrastructure,network engineer,2026-12-10T11:00:41,20261210-105551,2026-12-07T13:21:58,2027-02-05T13:21:58,1,110,15,,Senior Management,Master's Degree,True,,,,,IT/Software Development | C-Level Executive/GM/Director | Engineering - Telecom/Technology,Computer Science | Engineering | Information Technology (IT) | Technology | Software Engineering | Infrastructure as a Service | Network Infrastructure | Infrastructure Design | infra stracure,Full Time,On-site,"Company Description
+Shiny White is a dental service organization that began in 2009 with a single clinic and has grown to six centers across Egypt, offering comprehensive dental care under one roof. The organization maintains a strong competitive edge by providing consistent, up-to-date treatment modalities and integrating cutting-edge dental technology. With a fully integrated infrastructure and a team of over 450 administrative and medical professionals,
+Role Description
+The Director of Information Technology is a full-time, on-site leadership role
+responsible for overseeing all IT functions across Shiny White’s centers.
+This role involves developing and executing the organization’s IT strategy, aligning technology initiatives with business objectives, and ensuring reliable, secure, and efficient IT operations. Day-to-day responsibilities include managing infrastructure and systems, supervising IT teams, overseeing network security, and implementing policies and standards for data protection and compliance.
+The Director will collaborate with clinical and administrative leaders to support digital transformation, optimize the use of dental and healthcare technologies, and drive continuous improvement in IT services. The position also includes vendor management, budget planning, risk assessment, and leading projects related to system upgrades, integrations, and new technology deployments.
+Hiring: IT Director | Shiny White Dental Centers
+Shiny White Dental Centers is looking for an experienced IT Director to lead our technology strategy and operations across our centers. You will own the systems, infrastructure, and security that keep our clinics and teams running smoothly, and drive digital improvement as we grow.
+Job description:
+Define and lead the IT strategy and roadmap in line with business growth
+Oversee IT infrastructure, networks, servers, and end-user support across all centers
+Manage and secure business and patient data, including backup, access control, and cybersecurity practices
+Lead the selection, implementation, and integration of business systems (clinic management software, ERP, HR and payroll systems)
+Manage IT vendors, contracts, licenses, and budgets
+Build, lead, and develop the IT team
+Plan for business continuity, disaster recovery, and system uptime
+Creating IT project budgets and reallocating resources where necessary
+Directing the recruitment of IT staff and mentoring the IT section head.
+Developing a renewal and upgrade schedule for company software programs
+Running vendor management process to ensure the company’s data security
+Aligning IT infrastructure with current and future business requirements and goals","Define and lead the IT strategy and roadmap in line with business growth | Oversee IT infrastructure, networks, servers, and end-user support across all centers | Manage and secure business and patient data, including backup, access control, and cybersecurity practices | Lead the selection, implementation, and integration of business systems (clinic management software, ERP, HR and payroll systems) | Manage IT vendors, contracts, licenses, and budgets | Build, lead, and develop the IT team | Plan for business continuity, disaster recovery, and system uptime | Creating IT project budgets and reallocating resources where necessary | Directing the recruitment of IT staff and mentoring the IT section head. | Developing a renewal and upgrade schedule for company software programs | Running vendor management process to ensure the company’s data security | Aligning IT infrastructure with current and future business requirements and goals","Requirements
+- Extensive experience in IT management, including a senior leadership role
+- Strong background in infrastructure, networks, systems administration, and information security
+- Experience with business applications, ERP, or healthcare/clinic management systems (a strong plus)
+- Proven experience managing vendors, budgets, and teams
+- Strong problem-solving, decision-making, and communication skills
+- Bachelor's degree in Computer Science, IT, or a related field
+Qualifications
+Strong background in IT Management and IT Operations, with experience leading multi-site technology environments.
+Proven expertise in IT Strategy, including planning, governance, and aligning technology roadmaps with organizational goals.
+Hands-on experience with Network Security, data protection, and cybersecurity best practices.
+Bachelor’s or Master’s degree in Information Technology, Computer Science, or a related field.
+Bachelor's degree in Engineering
+15+ years experience in
+ERP in healthcare (HCIS)
+Strong familiarity with project management software tools, methodologies, and best practices","Strong background in IT Management and IT Operations, with experience leading multi-site technology environments. | Proven expertise in IT Strategy, including planning, governance, and aligning technology roadmaps with organizational goals. | Hands-on experience with Network Security, data protection, and cybersecurity best practices. | Bachelor’s or Master’s degree in Information Technology, Computer Science, or a related field. | Bachelor's degree in Engineering | 15+ years experience inERP in healthcare (HCIS) | Strong familiarity with project management software tools, methodologies, and best practices"
+IT Help Desk,https://wuzzuf.net/jobs/p/slafylmdxpvb-it-help-desk-egyptian-company-for-cosmetics-cairo-egypt,Egyptian Company for Cosmetics,https://wuzzuf.net/jobs/careers/Egyptian-For-Cosmetics-Egypt-11636,Egypt | Cairo | Nasr City,2 days ago,https://images.wuzzuf-data.net/files/company_logo/Egyptian-For-Cosmetics-Egypt-11636-1618134411.png?height=90&width=90,Full Time | On-site,Experienced,2+ Yrs of Exp,Installation/Maintenance/Repair | IT/Software Development | Engineering - Telecom/Technology | Maintenance | Network Administration | Networking | Information Technology (IT) | Troubleshooting | Computer Science | Technical Support,system administrator,2026-12-10T11:00:57,20261210-105551,2026-12-08T11:14:33,2027-02-06T11:14:33,1,365,2,,Experienced,Bachelor's Degree,True,,,,,Installation/Maintenance/Repair | IT/Software Development | Engineering - Telecom/Technology,Maintenance | Network Administration | Networking | Information Technology (IT) | Troubleshooting | Computer Science | Technical Support | Hardware Maintenance | Active Directory | Customer Service | System Administration | Ticketing Systems,Full Time,On-site,"We are looking for a skilled and proactive
+IT Help Desk Specialist
+to join our team in
+Cairo, Egypt
+. In this role, you will be responsible for maintaining and optimizing our IT infrastructure, ensuring reliable network connectivity, system performance, and seamless technical support across the organization.
+Your Impact:
+As a key member of our IT team, you will play an essential role in managing and maintaining our IT infrastructure, troubleshooting technical issues, and ensuring the availability and efficiency of our systems. From administering network workstations and maintaining hardware to identifying system performance issues and implementing effective solutions, your contribution will directly support business continuity and operational efficiency.
+What You Will Do:
+Administer and maintain network workstations, operating systems, and network protocols, including TCP/IP.
+Install, configure, upgrade, and maintain computers, workstations, LAN/WAN networks, network cabling, printers, and other IT-related equipment.
+Investigate user-reported technical issues, identify root causes, and implement effective solutions.
+Troubleshoot networks, systems, hardware, and applications to resolve technical malfunctions and operational issues.
+Monitor network utilization and system performance, identifying potential issues that may affect availability and efficiency.
+Anticipate network and communication challenges and implement preventive measures to minimize downtime.
+Evaluate and recommend purchases of computers, networking equipment, peripherals, and software based on operational requirements.
+Coordinate system maintenance activities and communicate any expected service interruptions to relevant users.
+Identify and implement improvements to enhance system performance and meet business requirements.
+Maintain proper documentation of technical issues, troubleshooting activities, and implemented solutions.
+Oversee hardware maintenance and repairs, coordinating with external service providers and technicians whenever required.
+Team & Culture:
+Join a collaborative and fast-paced work environment where reliability, problem-solving, and continuous improvement are highly valued. We offer an
+on-site working environment
+where you can contribute to maintaining and developing our IT infrastructure while expanding your technical expertise.
+If you are passionate about technology, enjoy troubleshooting complex technical issues, and take pride in keeping systems running efficiently, we'd love to hear from you!","Administer and maintain network workstations, operating systems, and network protocols, including TCP/IP. | Install, configure, upgrade, and maintain computers, workstations, LAN/WAN networks, network cabling, printers, and other IT-related equipment. | Investigate user-reported technical issues, identify root causes, and implement effective solutions. | Troubleshoot networks, systems, hardware, and applications to resolve technical malfunctions and operational issues. | Monitor network utilization and system performance, identifying potential issues that may affect availability and efficiency. | Anticipate network and communication challenges and implement preventive measures to minimize downtime. | Evaluate and recommend purchases of computers, networking equipment, peripherals, and software based on operational requirements. | Coordinate system maintenance activities and communicate any expected service interruptions to relevant users. | Identify and implement improvements to enhance system performance and meet business requirements. | Maintain proper documentation of technical issues, troubleshooting activities, and implemented solutions. | Oversee hardware maintenance and repairs, coordinating with external service providers and technicians whenever required.","Relevant Experience:
+Minimum
+2 years of experience
+in a similar IT Technical Support or Help Desk role.
+Educational Background:
+A degree in
+Computer Science, Information Technology, or a related field
+.
+Technical Knowledge:
+Good understanding of
+computer hardware, software, operating systems, and technical troubleshooting
+.
+Networking Skills:
+Basic knowledge of
+LAN/WAN networking and TCP/IP protocols
+.
+Hands-on Experience:
+Practical experience in installing, configuring, upgrading, and maintaining computers, printers, and other IT-related devices.
+Communication & Problem-Solving:
+Good communication, presentation, and analytical problem-solving skills.
+Work Capabilities:
+Ability to work independently, prioritize tasks, and handle multiple technical support requests efficiently.
+Location & Availability:
+Full-time,
+on-site position
+based in
+Nasr City, Cairo, Egypt
+.","Relevant Experience:Minimum2 years of experiencein a similar IT Technical Support or Help Desk role. | Educational Background:A degree inComputer Science, Information Technology, or a related field. | Technical Knowledge:Good understanding ofcomputer hardware, software, operating systems, and technical troubleshooting. | Networking Skills:Basic knowledge ofLAN/WAN networking and TCP/IP protocols. | Hands-on Experience:Practical experience in installing, configuring, upgrading, and maintaining computers, printers, and other IT-related devices. | Communication & Problem-Solving:Good communication, presentation, and analytical problem-solving skills. | Work Capabilities:Ability to work independently, prioritize tasks, and handle multiple technical support requests efficiently. | Location & Availability:Full-time,on-site positionbased inNasr City, Cairo, Egypt."
+Senior VMware Engineer,https://wuzzuf.net/jobs/p/jzgypwkgrdtc-senior-vmware-engineer-roaya-cairo-egypt,Roaya,https://wuzzuf.net/jobs/careers/Roaya-Electronic-Egypt-22686,Egypt | Cairo | Maadi,1 day ago,https://images.wuzzuf-data.net/files/company_logo/Roaya-IT-Solutions--Egypt-22686-1643800444.png?height=90&width=90,Full Time | On-site,Experienced,3 - 7 Yrs of Exp,IT/Software Development | Engineering - Telecom/Technology | Computer Science | Information Technology (IT) | Vmware,cloud engineer,2026-12-10T11:01:20,20261210-105551,2026-12-09T10:42:56,2027-02-07T10:42:56,1,30,3,7,Experienced,Bachelor's Degree,True,,,,,IT/Software Development | Engineering - Telecom/Technology,Computer Science | Information Technology (IT) | Vmware,Full Time,On-site,"We are looking for a skilled Senior Cloud & VMware Engineer to join our IT team. The ideal candidate will have hands-on experience in virtualization, cloud infrastructure, enterprise storage, backup solutions, and network infrastructure.
+In this role, you will be responsible for designing, implementing, maintaining, and optimizing IT infrastructure to ensure high availability, performance, security, and reliability. The position requires strong technical knowledge, practical troubleshooting skills, and the ability to manage and support complex infrastructure environments.
+Key Responsibilities
+Virtualization & Cloud Infrastructure
+Design, deploy, administer, and optimize VMware vSphere and Hyper-V environments.
+Install, configure, upgrade, and troubleshoot VMware infrastructure and related components.
+Monitor and maintain virtual infrastructure performance, availability, and capacity.
+Install, configure, and manage VMware Aria Operations (vRealize Operations) and VMware Aria Operations for Logs (vRealize Log Insight).
+Storage & Backup Management
+Configure, manage, and troubleshoot Dell EMC Storage solutions.
+Configure, manage, and troubleshoot Veeam Backup & Replication solutions.
+Networking & Systems Administration
+Design, implement, and maintain network infrastructure, including routers, switches, firewalls, VPNs, load balancers, and QoS.
+Ensure network reliability, security, scalability, and high availability.
+Install, update, and maintain operating systems, service packs, security patches, and bug fixes.
+Infrastructure Monitoring & Support
+Monitor infrastructure performance and recommend improvements to optimize system efficiency.
+Support infrastructure automation and integrate compute, storage, and network management solutions.
+Troubleshoot complex infrastructure issues and provide timely technical support.
+Maintain accurate technical documentation, procedures, and operational guidelines.","Design, deploy, administer, and optimize VMware vSphere and Hyper-V environments. | Install, configure, upgrade, and troubleshoot VMware infrastructure and related components. | Monitor and maintain virtual infrastructure performance, availability, and capacity. | Install, configure, and manage VMware Aria Operations (vRealize Operations) and VMware Aria Operations for Logs (vRealize Log Insight). | Configure, manage, and troubleshoot Dell EMC Storage solutions. | Configure, manage, and troubleshoot Veeam Backup & Replication solutions. | Design, implement, and maintain network infrastructure, including routers, switches, firewalls, VPNs, load balancers, and QoS. | Ensure network reliability, security, scalability, and high availability. | Install, update, and maintain operating systems, service packs, security patches, and bug fixes. | Monitor infrastructure performance and recommend improvements to optimize system efficiency. | Support infrastructure automation and integrate compute, storage, and network management solutions. | Troubleshoot complex infrastructure issues and provide timely technical support. | Maintain accurate technical documentation, procedures, and operational guidelines.","Education
+Bachelor's degree in Computer Science, Information Technology, or a related field (or equivalent certifications).
+Experience
+3+ years of hands-on experience with VMware vSphere administration.
+3+ years of experience with enterprise storage and backup solutions.
+Experience with Dell EMC Storage and Veeam Backup & Replication.
+Experience with VMware Aria Operations (vRealize Operations) and Aria Operations for Logs (vRealize Log Insight).
+Good understanding of virtualization, cloud infrastructure, networking, and system administration.
+Hands-on experience with network monitoring, diagnostics, and performance analysis tools.
+Strong troubleshooting and problem-solving skills.
+Very good command of written and spoken English.
+Preferred Technical Skills
+VMware vSphere
+VMware Aria Suite (vRealize Operations & Log Insight)
+Hyper-V
+Dell EMC Storage
+Veeam Backup & Replication
+Networking (Routing, Switching, VPN, Firewalls, Load Balancing)
+Windows Server & Linux Administration
+Certifications
+Required
+VMware Certified Professional (VCP)
+CCNA
+Preferred
+CCNP Enterprise (Routing & Switching)
+Linux Certification (RHCSA or equivalent)
+Microsoft Certification (MCSE or equivalent)","EducationBachelor's degree in Computer Science, Information Technology, or a related field (or equivalent certifications).Experience3+ years of hands-on experience with VMware vSphere administration.3+ years of experience with enterprise storage and backup solutions.Experience with Dell EMC Storage and Veeam Backup & Replication.Experience with VMware Aria Operations (vRealize Operations) and Aria Operations for Logs (vRealize Log Insight).Good understanding of virtualization, cloud infrastructure, networking, and system administration.Hands-on experience with network monitoring, diagnostics, and performance analysis tools.Strong troubleshooting and problem-solving skills.Very good command of written and spoken English.Preferred Technical SkillsVMware vSphereVMware Aria Suite (vRealize Operations & Log Insight)Hyper-VDell EMC StorageVeeam Backup & ReplicationNetworking (Routing, Switching, VPN, Firewalls, Load Balancing)Windows Server & Linux AdministrationCertificationsRequiredVMware Certified Professional (VCP)CCNAPreferredCCNP Enterprise (Routing & Switching)Linux Certification (RHCSA or equivalent)Microsoft Certification (MCSE or equivalent) | Bachelor's degree in Computer Science, Information Technology, or a related field (or equivalent certifications). | 3+ years of hands-on experience with VMware vSphere administration. | 3+ years of experience with enterprise storage and backup solutions. | Experience with Dell EMC Storage and Veeam Backup & Replication. | Experience with VMware Aria Operations (vRealize Operations) and Aria Operations for Logs (vRealize Log Insight). | Good understanding of virtualization, cloud infrastructure, networking, and system administration. | Hands-on experience with network monitoring, diagnostics, and performance analysis tools. | Strong troubleshooting and problem-solving skills. | Very good command of written and spoken English. | VMware vSphere | VMware Aria Suite (vRealize Operations & Log Insight) | Hyper-V | Dell EMC Storage | Veeam Backup & Replication | Networking (Routing, Switching, VPN, Firewalls, Load Balancing) | Windows Server & Linux Administration | VMware Certified Professional (VCP) | CCNA | CCNP Enterprise (Routing & Switching) | Linux Certification (RHCSA or equivalent) | Microsoft Certification (MCSE or equivalent)"
+Contracts & IT Systems Specialist,https://wuzzuf.net/jobs/p/gm3lqwbb9jfe-contracts-it-systems-specialist-giza-egypt,Confidential,,Egypt | Giza,32 minutes ago,,Full Time | On-site,Experienced,3 - 7 Yrs of Exp,Business Development | Installation/Maintenance/Repair | Project/Program Management | Systems | Negotiation | system support,it support,2026-12-10T11:01:38,20261210-105551,2026-12-10T11:33:15,2027-02-08T11:33:15,1,,3,7,Experienced,Not Specified,True,,,,,Business Development | Installation/Maintenance/Repair | Project/Program Management,Systems | Negotiation | system support,Full Time,On-site,"Key Responsibilities:
+Manage company contracts, agreements, renewals, and amendments.
+Follow up on company systems, user accounts, domains, hosting, and business emails.
+Monitor vendor performance, compliance, and contractual obligations.
+Coordinate with suppliers, IT outsourcing companies, and service providers.
+Maintain contract records and prepare periodic reports.",,"Requirements:
+3–7 years of relevant experience.
+Good knowledge of contract and vendor management.
+Understanding of IT systems, business applications, and IT services.
+Strong communication, negotiation, and organizational skills.",
+IT Junior Specialist,https://wuzzuf.net/internship/2iv2lqmzurl4-it-junior-specialist-hayat-cairo-egypt,Hayat,https://wuzzuf.net/jobs/careers/Hayat-Kimya-Egypt-21625,Egypt | Cairo | Nasr City,23 hours ago,https://images.wuzzuf-data.net/files/company_logo/Hayat-Kimya-Egypt-21625-1623855171.jpg?height=90&width=90,Internship | On-site,Entry Level,Information Technology (IT),IT/Software Development | Computer Engineering | Computer Science | Information Technology (IT),it support,2026-12-10T11:01:47,20261210-105551,2026-12-09T12:11:26,2027-02-07T12:11:26,1,457,,,Entry Level,Bachelor's Degree,True,,,,,IT/Software Development,Computer Engineering | Computer Science | Information Technology (IT),Internship,On-site,"Operating Systems: Basic knowledge of Windows. Familiarity with Windows Server, macOS, or Linux is a plus.
+Networking: Basic understanding of TCP/IP, DHCP, DNS, Wi-Fi, LAN, and basic network troubleshooting.
+Software: Good knowledge of Microsoft Office / Microsoft 365 and common business applications.
+Hardware: Basic knowledge of PC/laptop hardware, peripherals, and troubleshooting.
+Active Directory: Basic understanding of user account management, password resets, permissions, and group membership is a plus.
+IT Support: Basic understanding of troubleshooting hardware, software, network, and user-access issues.
+Cybersecurity: Basic awareness of cybersecurity principles, phishing, malware, password security, and safe IT practices.
+Troubleshooting: Ability to diagnose basic technical issues and follow a structured approach to resolving problems.","Operating Systems: Basic knowledge of Windows. Familiarity with Windows Server, macOS, or Linux is a plus. | Networking: Basic understanding of TCP/IP, DHCP, DNS, Wi-Fi, LAN, and basic network troubleshooting. | Software: Good knowledge of Microsoft Office / Microsoft 365 and common business applications. | Hardware: Basic knowledge of PC/laptop hardware, peripherals, and troubleshooting. | Active Directory: Basic understanding of user account management, password resets, permissions, and group membership is a plus. | IT Support: Basic understanding of troubleshooting hardware, software, network, and user-access issues. | Cybersecurity: Basic awareness of cybersecurity principles, phishing, malware, password security, and safe IT practices. | Troubleshooting: Ability to diagnose basic technical issues and follow a structured approach to resolving problems.","Bachelor’s degree in information technology, Computer Science, Information Systems, or a related field.
+Fresh graduates are welcome to apply.
+Relevant internships, university projects, or practical IT experience are considered an advantage.
+Good command of English, both written and spoken.
+Ability to read and understand technical documentation and communicate effectively in English.","Bachelor’s degree in information technology, Computer Science, Information Systems, or a related field. | Fresh graduates are welcome to apply. | Relevant internships, university projects, or practical IT experience are considered an advantage. | Good command of English, both written and spoken. | Ability to read and understand technical documentation and communicate effectively in English."
+Pre Sales Engineer,https://wuzzuf.net/jobs/p/yxaxvsg6wg1t-pre-sales-engineer-get-group-egypt-cairo-egypt,GET Group- Egypt,https://wuzzuf.net/jobs/careers/GET-Group--Egypt-Egypt-3132,Egypt | Cairo | Sheraton,4 days ago,https://images.wuzzuf-data.net/files/company_logo/GET-group-Egypt-3132.jpg?height=90&width=90,Full Time | On-site,Experienced,2 - 5 Yrs of Exp,IT/Software Development | Sales/Retail | ELV | CCTV System | Fire Alarm Systems | Intrusion Prevention System (IPS) | Integrated Physical Security systems | BOQs | Technical Estimation | System Design,presales engineer,2026-12-10T11:03:10,20261210-105551,2026-12-06T12:30:00,2027-02-04T12:30:00,1,40,2,5,Experienced,Bachelor's Degree,True,,,,,IT/Software Development | Sales/Retail,ELV | CCTV System | Fire Alarm Systems | Intrusion Prevention System (IPS) | Integrated Physical Security systems | BOQs | Technical Estimation | System Design | VMS | Access Control | Structured Cabling | IP addressing | VLANs | Pre-sales Support | Proposal Writing,Full Time,On-site,"Are you ready to shape the future of integrated security and infrastructure? We are looking for a high-energy, technically-savvy
+Pre-Sales Engineer
+to join our team in
+Sheraton, Cairo, Egypt
+. This is your chance to be the technical mastermind behind cutting-edge solutions that protect people and assets across the region.
+Overview
+As a Pre-Sales Engineer, you will bridge the gap between complex technical requirements and client-focused solutions. You will work
+on-site
+in
+Sheraton
+, collaborating with sales teams and clients to design robust
+ELV and Security systems
+that set new industry standards.
+Your Responsibilities
+Design and Architect:
+Create comprehensive
+System Designs
+for ELV, CCTV, and Integrated Physical Security systems.
+Technical Estimation:
+Develop precise
+Bills of Quantities (BOQs)
+and technical estimations that ensure project feasibility and profitability.
+Network Integration:
+Configure and plan
+IP addressing
+and
+VLANs
+to support seamless communication across structured cabling networks.
+Client Engagement:
+Present technical proposals with confidence, demonstrating the value of our
+Fire Alarm Systems
+,
+VMS
+, and
+Access Control
+solutions.
+Innovation:
+Stay ahead of the curve by integrating
+Intrusion Prevention Systems (IPS)
+into holistic security frameworks.
+Team and Culture
+You will join a
+forward-thinking team
+of engineers who value precision, creativity, and technical excellence. We foster a culture where your technical expertise directly impacts our growth and client satisfaction.
+Growth and Impact
+This role offers significant
+growth opportunities
+as you take ownership of the pre-sales lifecycle for high-profile projects. Your work will be the foundation upon which our implementation teams build world-class security infrastructures.","Design and Architect:Create comprehensiveSystem Designsfor ELV, CCTV, and Integrated Physical Security systems. | Technical Estimation:Develop preciseBills of Quantities (BOQs)and technical estimations that ensure project feasibility and profitability. | Network Integration:Configure and planIP addressingandVLANsto support seamless communication across structured cabling networks. | Client Engagement:Present technical proposals with confidence, demonstrating the value of ourFire Alarm Systems,VMS, andAccess Controlsolutions. | Innovation:Stay ahead of the curve by integratingIntrusion Prevention Systems (IPS)into holistic security frameworks.","Experience:
+2-5 years of proven success in a
+Pre-Sales Engineering
+or technical design role within the ELV and security sector.
+Technical Mastery:
+Deep expertise in
+CCTV System
+,
+Fire Alarm Systems
+,
+Access Control
+, and
+VMS
+.
+Estimation Skills:
+Expert-level proficiency in generating
+BOQs
+and performing detailed
+Technical Estimation
+.
+Networking Knowledge:
+Solid understanding of
+Structured Cabling
+,
+IP addressing
+, and
+VLANs
+.
+Security Expertise:
+Hands-on experience with
+Intrusion Prevention System (IPS)
+and
+Integrated Physical Security systems
+.
+Career Level:
+This is an
+Experienced
+level position requiring a proactive mindset and the ability to handle complex
+System Design
+tasks independently.","Experience:2-5 years of proven success in aPre-Sales Engineeringor technical design role within the ELV and security sector. | Technical Mastery:Deep expertise inCCTV System,Fire Alarm Systems,Access Control, andVMS. | Estimation Skills:Expert-level proficiency in generatingBOQsand performing detailedTechnical Estimation. | Networking Knowledge:Solid understanding ofStructured Cabling,IP addressing, andVLANs. | Security Expertise:Hands-on experience withIntrusion Prevention System (IPS)andIntegrated Physical Security systems. | Career Level:This is anExperiencedlevel position requiring a proactive mindset and the ability to handle complexSystem Designtasks independently."
+Senior Graphic Designer,https://wuzzuf.net/jobs/p/xc88av0y5tig-senior-graphic-designer-gl-print-cairo-egypt,GL Print,https://wuzzuf.net/jobs/careers/GL-Print-Egypt-144981,Egypt | Cairo | Maadi,3 days ago,https://images.wuzzuf-data.net/files/company_logo/2558967736a2ab2cb1afca.jpeg?height=90&width=90,Full Time | On-site,Experienced,10+ Yrs of Exp,Creative/Design/Art | Marketing/PR/Advertising | Motion | Motion Graphics | Graphic Design | Design | Adobe illustrator | Adobe Photoshop | Advertising | Creative,graphic designer,2026-12-10T11:03:31,20261210-105551,2026-12-07T17:59:55,2027-02-05T17:59:55,1,83,10,,Experienced,Bachelor's Degree,True,,,,,Creative/Design/Art | Marketing/PR/Advertising,Motion | Motion Graphics | Graphic Design | Design | Adobe illustrator | Adobe Photoshop | Advertising | Creative | Printing,Full Time,On-site,"GL Print
+, a company specializing in printing, advertising, and promotional services, is seeking an experienced and creative
+Senior Graphic Designer
+with a strong design background and the ability to develop innovative concepts and transform them into high-quality advertising and print materials.
+Job Responsibilities:
+Design and produce a wide range of advertising and promotional materials.
+Develop visual identities and branding designs.
+Create social media advertisements and marketing materials.
+Prepare print-ready files in accordance with required technical printing specifications.
+Develop creative design concepts and solutions that meet the company's and clients' requirements.
+Stay up to date with the latest trends and developments in graphic design and advertising.
+Competitive salary based on experience and qualifications.
+Performance-based incentives and bonuses.",Design and produce a wide range of advertising and promotional materials. | Develop visual identities and branding designs. | Create social media advertisements and marketing materials. | Prepare print-ready files in accordance with required technical printing specifications. | Develop creative design concepts and solutions that meet the company's and clients' requirements. | Stay up to date with the latest trends and developments in graphic design and advertising. | Competitive salary based on experience and qualifications. | Performance-based incentives and bonuses.,"Strong professional experience in graphic design, preferably within the printing and advertising industry.
+Advanced proficiency in the following Adobe applications:
+Adobe Photoshop
+Adobe Illustrator
+Adobe InDesign
+Good experience in preparing designs for various printing processes.
+Strong artistic and creative skills, with the ability to develop and enhance visual concepts.
+Excellent attention to detail, accuracy, and the ability to work under pressure.","Strong professional experience in graphic design, preferably within the printing and advertising industry. | Advanced proficiency in the following Adobe applications:Adobe PhotoshopAdobe IllustratorAdobe InDesign | Adobe Photoshop | Adobe Illustrator | Adobe InDesign | Good experience in preparing designs for various printing processes. | Strong artistic and creative skills, with the ability to develop and enhance visual concepts. | Excellent attention to detail, accuracy, and the ability to work under pressure."
+AI Content Creator & Graphic Designer,https://wuzzuf.net/jobs/p/do9weojlxlgo-ai-content-creator-graphic-designer-alfuhod-cairo-egypt,Alfuhod,https://wuzzuf.net/jobs/careers/alfuhod-kuwait-138026,Egypt | Cairo | Maadi,2 days ago,https://images.wuzzuf-data.net/files/company_logo/1547364771694cf7d168162.jpeg?height=90&width=90,Full Time | On-site,Entry Level,1 - 3 Yrs of Exp,Creative/Design/Art | Media/Journalism/Publishing | AI | Design | Graphic Design | Social Media | Video Editing | Creative | Content Creation,graphic designer,2026-12-10T11:03:31,20261210-105551,2026-12-08T11:43:11,2027-02-06T11:43:11,3,124,1,3,Entry Level,Bachelor's Degree,True,,,,,Creative/Design/Art | Media/Journalism/Publishing,AI | Design | Graphic Design | Social Media | Video Editing | Creative | Content Creation,Full Time,On-site,"We are looking for a creative and talented AI Content Creator & Graphic Designer to join our marketing team in Egypt. The ideal candidate should combine professional graphic design skills with AI-powered tools to create engaging visual content, promotional materials, and marketing campaigns.
+Key Responsibilities
+Create engaging social media posts, stories, and advertisements.
+Generate AI-powered images and videos for products and marketing campaigns.
+Design promotional banners, flyers, and digital marketing materials.
+Produce short-form videos, reels, and promotional animations.
+Edit and enhance product images using AI tools.
+Develop creative concepts for marketing campaigns.
+Maintain brand identity and consistency across all platforms.
+Stay updated with the latest AI content creation trends and technologies.","Create engaging social media posts, stories, and advertisements. | Generate AI-powered images and videos for products and marketing campaigns. | Design promotional banners, flyers, and digital marketing materials. | Produce short-form videos, reels, and promotional animations. | Edit and enhance product images using AI tools. | Develop creative concepts for marketing campaigns. | Maintain brand identity and consistency across all platforms. | Stay updated with the latest AI content creation trends and technologies.","Requirements
+1–3 years of experience in graphic design and content creation.
+Proficiency in Photoshop, Illustrator, and Canva.
+Experience with AI tools such as ChatGPT, Midjourney, Adobe Firefly, or similar platforms.
+Knowledge of video editing tools such as CapCut or Premiere Pro.
+Strong creative and visual communication skills.
+Experience creating social media content.
+A portfolio showcasing previous design and AI-generated work.
+Preferred Qualifications
+Experience in retail, electronics, or gaming industries.
+Ability to create realistic AI product visuals and promotional videos.
+Understanding of social media marketing trends.","1–3 years of experience in graphic design and content creation. | Proficiency in Photoshop, Illustrator, and Canva. | Experience with AI tools such as ChatGPT, Midjourney, Adobe Firefly, or similar platforms. | Knowledge of video editing tools such as CapCut or Premiere Pro. | Strong creative and visual communication skills. | Experience creating social media content. | A portfolio showcasing previous design and AI-generated work. | Experience in retail, electronics, or gaming industries. | Ability to create realistic AI product visuals and promotional videos. | Understanding of social media marketing trends."
+Senior Graphic Designer,https://wuzzuf.net/jobs/p/efovim5tsqud-senior-graphic-designer-cairo-egypt,Confidential,,Egypt | Cairo | Heliopolis,3 days ago,,Full Time | On-site,Experienced,3 - 7 Yrs of Exp,Creative/Design/Art | Marketing/PR/Advertising | Graphic Design | Design | Adobe Photoshop | Adobe illustrator,graphic designer,2026-12-10T11:03:31,20261210-105551,2026-12-07T14:19:21,2027-02-05T14:19:21,1,138,3,7,Experienced,Not Specified,True,,,,,Creative/Design/Art | Marketing/PR/Advertising,Graphic Design | Design | Adobe Photoshop | Adobe illustrator,Full Time,On-site,"We are seeking a highly creative and experienced Senior Graphic Designer (Motion) to lead the development of visually compelling motion graphics and digital content. This role combines strong design fundamentals with advanced animation skills to create engaging visual storytelling across multiple platforms. The ideal candidate has a keen eye for detail, a passion for motion design, and the ability to translate concepts into impactful visuals that align with brand identity.
+Key Responsibilities
+Conceptualize, design, and produce high-quality motion graphics for digital campaigns, social media, websites, and video content
+Collaborate with marketing, content, and product teams to develop creative concepts and visual narratives
+Lead the motion design process from storyboard to final delivery
+Ensure consistency of brand identity across all visual and motion assets
+Mentor and guide junior designers, providing feedback and creative direction
+Stay up to date with design trends, tools, and emerging motion techniques
+Manage multiple projects simultaneously while meeting deadlines
+Optimize motion graphics for various platforms (web, mobile, social media)
+Work closely with video editors, copywriters, and other stakeholders to deliver cohesive content","Conceptualize, design, and produce high-quality motion graphics for digital campaigns, social media, websites, and video content | Collaborate with marketing, content, and product teams to develop creative concepts and visual narratives | Lead the motion design process from storyboard to final delivery | Ensure consistency of brand identity across all visual and motion assets | Mentor and guide junior designers, providing feedback and creative direction | Stay up to date with design trends, tools, and emerging motion techniques | Manage multiple projects simultaneously while meeting deadlines | Optimize motion graphics for various platforms (web, mobile, social media) | Work closely with video editors, copywriters, and other stakeholders to deliver cohesive content","Qualifications
+• Bachelor’s degree in Graphic Design, Multimedia, or related field (preferred)
+• Strong proficiency in Adobe Illustrator, Photoshop, and InDesign
+• Experience designing social media content, marketing assets, and digital campaigns
+• Strong experience in motion graphics and animated social media content
+• Ability to create print-ready files for marketing materials (posters, table tents, QR menus, etc.)
+• Good understanding of typography, color theory, and layout design
+• Strong attention to detail and ability to work on multiple projects simultaneously
+• A strong portfolio demonstrating marketing and social media design work",
+E-commerce Graphic Designer,https://wuzzuf.net/jobs/p/7bslpdbgjngq-e-commerce-graphic-designer-oppo-egypt-cairo-egypt,OPPO Egypt,https://wuzzuf.net/jobs/careers/OPPO-Egypt-For-Trade-and-Distribution-Egypt-7132,Egypt | Cairo | Nasr City,3 days ago,https://images.wuzzuf-data.net/files/company_logo/1915097323695cc077adf69.png?height=90&width=90,Full Time | On-site,Entry Level,1 - 3 Yrs of Exp,Creative/Design/Art | Marketing/PR/Advertising | Media/Journalism/Publishing | Adobe illustrator | Adobe Photoshop | Advertising | Design | Creative | Graphic | Graphic Design,graphic designer,2026-12-10T11:03:31,20261210-105551,2026-12-07T10:35:14,2027-02-05T10:35:14,1,176,1,3,Entry Level,Bachelor's Degree,True,,,,,Creative/Design/Art | Marketing/PR/Advertising | Media/Journalism/Publishing,Adobe illustrator | Adobe Photoshop | Advertising | Design | Creative | Graphic | Graphic Design | illustrator | Marketing | Photography | photoshop | Video Editing | Creative Thinking,Full Time,On-site,"Develop and design creative visual assets for OPPO’s e-commerce platforms, including product images, campaign Key Visuals (KVs), banners, product detail pages, and page modules.
+Create and adapt visual materials for the D2C official website, Amazon, Noon, and promotional campaigns.
+Localize marketing assets provided by HQ to align with the local market while maintaining OPPO’s brand identity.
+Ensure all designs follow brand guidelines, visual standards, and platform requirements.
+Collaborate with marketing, digital marketing, and other design teams to deliver creative materials that support promotional activities and business objectives.
+Work on both online and offline design materials when required.
+Maintain high standards of visual quality, accuracy, and consistency across all platforms.
+Ensure timely delivery of design projects while handling multiple tasks and deadlines.
+Develop creative concepts and visual styles that appeal to young audiences and support product marketing and sales conversion.","Develop and design creative visual assets for OPPO’s e-commerce platforms, including product images, campaign Key Visuals (KVs), banners, product detail pages, and page modules. | Create and adapt visual materials for the D2C official website, Amazon, Noon, and promotional campaigns. | Localize marketing assets provided by HQ to align with the local market while maintaining OPPO’s brand identity. | Ensure all designs follow brand guidelines, visual standards, and platform requirements. | Collaborate with marketing, digital marketing, and other design teams to deliver creative materials that support promotional activities and business objectives. | Work on both online and offline design materials when required. | Maintain high standards of visual quality, accuracy, and consistency across all platforms. | Ensure timely delivery of design projects while handling multiple tasks and deadlines. | Develop creative concepts and visual styles that appeal to young audiences and support product marketing and sales conversion.","Bachelor's degree in Graphic Design, Fine Arts, Applied Arts, Marketing, Advertising, or a related field.
+1–3 years of experience in Graphic Design, preferably in E-commerce or the mobile phone industry.
+Previous experience working with e-commerce platforms such as Amazon, Noon, or official brand websites is preferred.
+Agency background is a plus.
+Professional proficiency in Adobe Photoshop and Illustrator.
+Good understanding of e-commerce visual standards, product images, banners, campaign Key Visuals (KVs), and product detail pages.
+Strong creative and aesthetic sense, with an understanding of current design trends and what appeals to young audiences.
+Ability to maintain brand consistency and follow visual guidelines.
+Strong attention to detail, accuracy, and time-management skills.
+Good communication and teamwork skills.
+Ability to handle multiple projects and meet tight deadlines.","Bachelor's degree in Graphic Design, Fine Arts, Applied Arts, Marketing, Advertising, or a related field. | 1–3 years of experience in Graphic Design, preferably in E-commerce or the mobile phone industry. | Previous experience working with e-commerce platforms such as Amazon, Noon, or official brand websites is preferred. | Agency background is a plus. | Professional proficiency in Adobe Photoshop and Illustrator. | Good understanding of e-commerce visual standards, product images, banners, campaign Key Visuals (KVs), and product detail pages. | Strong creative and aesthetic sense, with an understanding of current design trends and what appeals to young audiences. | Ability to maintain brand consistency and follow visual guidelines. | Strong attention to detail, accuracy, and time-management skills. | Good communication and teamwork skills. | Ability to handle multiple projects and meet tight deadlines."
+Graphic Designer,https://wuzzuf.net/jobs/p/z9kdzc4xzmfc-graphic-designer-canadian-international-school-cairo-egypt,Canadian International School,https://wuzzuf.net/jobs/careers/Canadian-International-School-Egypt-4844,Egypt | Cairo | New Cairo,3 days ago,https://images.wuzzuf-data.net/files/company_logo/Canadian-International-School-Egypt-4844-1500903671.png?height=90&width=90,Full Time | On-site,Experienced,2 - 5 Yrs of Exp,Creative/Design/Art | Marketing/PR/Advertising | Media/Journalism/Publishing | Marketing | Public Relations (PR) | Social Media | Graphic Design | Adobe illustrator | Adobe Photoshop | Communication,graphic designer,2026-12-10T11:03:31,20261210-105551,2026-12-07T15:32:53,2027-02-05T15:32:53,1,43,2,5,Experienced,Bachelor's Degree,True,,,,,Creative/Design/Art | Marketing/PR/Advertising | Media/Journalism/Publishing,Marketing | Public Relations (PR) | Social Media | Graphic Design | Adobe illustrator | Adobe Photoshop | Communication | Design | Management | Mass Communication,Full Time,On-site,"Assisting the marketing manager in writing and following up on marketing material (brochures, posters, flyers, etc.) for the School’s programs.
+Liaising with the relevant academic staff, including Directors of Studies and admissions tutors, to update the website, advertisements, and social media content as necessary
+Sourcing student, teacher and alumni testimonials
+Liaising with in-house and external designers for all production issues.
+Assisting the marketing manager with the School’s publicity stands and other events
+Ordering new stock as required and ensuring the supply of stock to events
+Supporting the Marketing Manager in booking, designing and tracking advertising for the School as required
+Creative input into new advertising campaigns
+Assistance with proofreading, copywriting, editing copy and information collection.
+Active response and interaction on Facebook and other social media channels.
+Updating information about the School on external websites and directories.
+Creating fresh and up-to-date web content to pass to the Web Development Officer and Web Designer as necessary.
+Providing ideas and input into the development of new e-marketing materials and channels.
+Proactively searching out information for PR purposes and writing press releases.
+Maintaining a photo library and arranging external photo shoots and filming with placement students and alumni as well as in-house photo shoots with School staff and students
+Representing and promoting the School at national and international exhibitions and providing market analysis post-event.
+Assistance and coordination at Open Days.
+Coordinating the School’s annual graduation prize-giving and other events
+Working with the Marketing Manager to analyze results in relation to the School’s marketing plans.
+Gathering information on competitor schools and programs.","Assisting the marketing manager in writing and following up on marketing material (brochures, posters, flyers, etc.) for the School’s programs. | Liaising with the relevant academic staff, including Directors of Studies and admissions tutors, to update the website, advertisements, and social media content as necessary | Sourcing student, teacher and alumni testimonials | Liaising with in-house and external designers for all production issues. | Assisting the marketing manager with the School’s publicity stands and other events | Ordering new stock as required and ensuring the supply of stock to events | Supporting the Marketing Manager in booking, designing and tracking advertising for the School as required | Creative input into new advertising campaigns | Assistance with proofreading, copywriting, editing copy and information collection. | Active response and interaction on Facebook and other social media channels. | Updating information about the School on external websites and directories. | Creating fresh and up-to-date web content to pass to the Web Development Officer and Web Designer as necessary. | Providing ideas and input into the development of new e-marketing materials and channels. | Proactively searching out information for PR purposes and writing press releases. | Maintaining a photo library and arranging external photo shoots and filming with placement students and alumni as well as in-house photo shoots with School staff and students | Representing and promoting the School at national and international exhibitions and providing market analysis post-event. | Assistance and coordination at Open Days. | Coordinating the School’s annual graduation prize-giving and other events | Working with the Marketing Manager to analyze results in relation to the School’s marketing plans. | Gathering information on competitor schools and programs.","Marketing or mass communication major
+Excellent command of the English Language
+Events management experience
+Creative
+Very strong written and oral communication skills
+Detail-oriented
+Artistic Eye
+Male /Female",Marketing or mass communication major | Excellent command of the English Language | Events management experience | Creative | Very strong written and oral communication skills | Detail-oriented | Artistic Eye | Male /Female

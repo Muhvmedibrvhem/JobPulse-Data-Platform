@@ -1,0 +1,291 @@
+﻿skill_id,skill_name,skill_level,skill_type,domain,parent_skill_name,aliases,weak_aliases,external_id
+102,Data Mining,concept,concept,data,,data mining;association rules;knowledge discovery,clustering,
+228,Recommender Systems,concept,concept,ai,Machine Learning,recommender system;recommender systems;recommendation system;recommendation systems;collaborative filtering;recommendation engine,N/A,none
+171, Ruby / Ruby on Rails,tool,framework,web,Web Development,ruby;ruby on rails;rails,-,N/A
+62,ISTQB,tool,certification,software,Software Testing & QA,istqb;ctfl,,N/A
+32,MySQL,tool,database,data,Database Management Systems,mysql; mariadb,,
+84,IT Support & Troubleshooting,concept,concept,systems,,technical support;it support;help desk;helpdesk;service desk;desktop support,troubleshooting;application support,
+128, Project Management,concept,concept,management,,project management;project scheduling;project lifecycle;pmp;prince2,risk management;project planning,
+0039,Excel,tool,tool,data,Data Analysis & Visualization,excel;advanced excel,spreadsheet;spreadsheets,
+0075,Object-Oriented Programming,Concept,concept,programming,,object-oriented; object oriented; oop; polymorphism,inheritance;classes,
+247,3D Modeling & Animation Tools,tool,tool,graphics,Computer Graphics,c4d;3d animation;3d modelling;v-ray;vray;substance painter;keyshot,-,
+17,HTML/CSS,tool,markup language,web,Web Development,HTML;HTML5;CSS;CSS3;XHTML,,N/A
+187,Payment Gateway Integration,tool,tool,web,E-Commerce,payment gateway;payment gateways;stripe;paypal;paymob;fawry;payment integration,null,
+279,Adaptability & Learning Agility,soft,soft skill,soft,,adaptability;fast learner;quick learner;self-learning;self learner;willingness to learn;eager to learn;continuous learning;self-motivated;self motivated,null,
+99,Data Warehousing / BI,concept,concept,data,,data warehouse; data warehousing; olap; business intelligence; bi developer,bi,
+274,Technical Sales & Presales,concept,concept,business,Communication Skills,presales; pre-sales; pre sales; technical sales; solution selling; rfp; rfq; proof of concept; client presentations,poc;demo,none
+67,Unity / Unreal,tool,tool,graphics,Multimedia & Game Development,unity;unreal engine;unreal,,
+181,Svelte & Modern JS Frameworks,tool,framework,web,Web Development,svelte;sveltekit;solidjs;astro;qwik,null,none
+166,CAD / Engineering Design Tools,tool,tool,hardware,Digital Logic / Hardware,autocad;solidworks;catia;altium;proteus;multisim,-,
+6,JavaScript,tool,programming language,web,Web Development,javascript;ecmascript;es6,js,none
+256,game design & level design,Concept,concept,graphics,Multimedia & Game Development,level design;game mechanics;gameplay;game engine;game engines;godot;cocos2d;monogame,,
+47,AWS,tool,cloud,CLOUD_DEVOPS,Cloud Computing,aws;amazon web services,,
+239,Theory of Computation & Automata,concept,concept,math,Discrete Mathematics,theory of computation;finite automata;turing machine;computability;complexity theory;context-free grammars,,N/A
+255, Audio & Sound Design,tool,tool,graphics,Multimedia & Game Development,sound design;audio editing;audacity;fl studio;pro tools;ableton;voice over;sound engineer;audio engineering;audio engineer,,
+205,VoIP & Unified Communications,tool,tool,networking,Computer Networks,voip;asterisk;cisco call manager;unified communications;ip telephony;pbx;ip pbx,,N/A
+79,Computer Architecture,Concept,concept,hardware,,computer architecture;computer organization;pipelining;processor organization;microprocessor;microprocessors,cache,
+253,Photography & Photo Editing,Tool,tool,design,Graphic Design,photography;photo editing;lightroom;photo retouching;image retouching;canva,,none
+144,Parallel & Distributed Computing,concept,concept,systems,,parallel computing;parallel algorithms;parallel computation;distributed systems;distributed computing;message-passing;multicore;high performance computing,,
+80,Digital Logic / Hardware,concept,concept,hardware,,digital logic;logic design;digital circuits;combinational;sequential circuits;flip-flops;electronic circuits;circuit analysis,electronics;semiconductors,
+241,Electronics & Circuit Design,concept,concept,hardware,Digital Logic / Hardware  ,analog circuits;circuit design;pcb design;pcb;op-amp;transistors;semiconductor,,
+127,Systems Analysis & Design,concept,concept,software,,systems analysis;system analysis;systems development life cycle;sdlc;structured analysis,systems design;enterprise architecture,
+26,Spring / Spring Boot,tool,framework,web,Web Development,spring boot;spring framework,spring,
+283,Negotiation & Persuasion,soft,soft skill,soft,,negotiation skills;persuasion;influencing,null,
+243,Control Systems,concept,concept,HARDWARE,Signal Processing,control theory;pid controller;pid control;feedback control;state space;automatic control;control systems engineering;control system design;digital control systems;feedback control systems,control systems,
+129,Quality Management,concept,concept,management,,quality management;quality assurance of information,quality standards,
+124,Agile / Scrum,concept,concept,software,,agile;scrum;kanban;agile methodologies,,
+119,Information Theory & Coding,concept,concept,math,,information theory;data compression;coding theory;error correcting,null,
+123,Software Testing & QA,concept,concept,software,,software testing;quality assurance;test design;software quality;verification and validation;test cases;unit testing;manual testing;regression testing;mobile testing,testing;qa;qc;quality control,
+7,TypeScript,Tool,programming language,web,Web Development,typescript,-,none
+109,Generative AI / LLMs,concept,concept,ai,,generative ai; llm; llms; large language models; chatgpt; prompt engineering; agentic ai; ai agents; langchain; openai; gpt-4; huggingface; llama; retrieval augmented generation; genai; model context protocol; context engineering,claude;anthropic;gemini,
+59,Wireshark / Packet Analysis,tool,tool,networking,Computer Networks,wireshark;packet analysis,,
+0204,Network Devices (Routing & Switching),tool,tool,networking,Computer Networks,"juniper, ospf, bgp, eigrp, mpls, switching, routers, switches, network devices",N/A,
+0277,Digital Transformation & IT Strategy,concept,concept,management,Information Systems Management,digital transformation;it strategy;togaf;cobit;it roadmap;technology strategy;it budgeting;vendor management,N/A,none
+215,Cloud Data Warehouses (Snowflake / Databricks / BigQuery),tool,cloud,data,Data Warehousing / BI,bigquery; redshift; synapse; azure synapse; microsoft fabric,,
+83,Network Administration,concept,concept,networking,,network management;network administration;network monitoring;snmp;system administration;systems administration;system administrator,troubleshooting,
+38,Firebase,tool,database ,data,NoSQL / Distributed Databases,firebase,,
+4, C,tool,programming language,programming,Programming Fundamentals,c programming;c language;ansi c,-,
+65,Photoshop / Illustrator,tool,tool,design,Graphic Design,photoshop; illustrator; adobe creative suite; adobe creative cloud; indesign; coreldraw,,
+66,premiere / after effects,tool,tool ,design,Motion Graphics & Video Editing,premiere;premiere pro;after effects;davinci resolve;final cut,N/A,N/A
+15,R,tool,programming language,data,Statistics & Probability,R PROGRAMMING;R LANGUAGE,-,
+140,Human-Computer Interaction,CONCEPT,concept,design,,human-computer interaction;human computer interaction;usability;gui,user interface;user interfaces,
+285,Arabic Language,soft,soft skill,soft,,arabic; arabic language; native arabic; fluent arabic,null,
+85,IT Service Management (ITIL),CONCEPT,concept,management,,itil; itsm; it service management; incident management; problem management; service level agreements; it operations; infrastructure management,service management,
+104,Data Science,concept,concept,data,,data science;data scientist,null,
+186,Progressive Web Apps & Browser APIs,concept,concept,web,Web Development,progressive web app;pwa;service workers;web sockets;websocket;websockets;webrtc,,
+51,Kubernetes,tool,tool,cloud_devops,Cloud Computing,kubernetes;k8s;helm,-,
+24,Vue.js,tool,framework,web,Web Development,"VUE,VUE.JS,VUEJS,NUXT",,
+147,Communication Skills,soft,soft skill,SOFT,,communication skills;interpersonal skills;presentation skills;verbal communication;written communication;interpersonal communication;communication and negotiation,communication,
+44,TensorFlow / PyTorch,tool,library,AI,Machine Learning,tensorflow;pytorch;keras,,
+74,Programming Fundamentals,Concept,concept,programming,,programming fundamentals;fundamentals of programming;structured programming;computer programming;control structures;algorithms and flowcharts;introduction to programming,programming,
+68,Blender / 3D Modeling,tool,tool,graphics,Computer Graphics,blender;3d modeling;3ds max;maya;cinema 4d;zbrush,N/A,
+0025,Django / Flask,tool,framework,web,Web Development,django;flask;fastapi,,
+106,Time Series / Forecasting,concept,concept,data,,time series,forecasting,
+150,Critical Thinking & Problem Solving,soft,soft skill,soft,,critical thinking;creative thinking;scientific thinking;analytical skills;analytical thinking;problem solving;problem-solving,,N/A
+110,Artificial Intelligence,concept,concept,ai,,artificial intelligence;intelligent agents;expert systems;knowledge representation;intelligent systems;knowledge engineering;computational intelligence;knowledge-based systems;knowledge based systems;rule-based systems;inference engines;genetic algorithms;evolutionary computation;swarm intelligence;fuzzy systems;metaheuristics,knowledge base;ai,
+261,test planning & uat,concept,concept,software,Software Testing & QA,uat;user acceptance testing;test plan;test plans;test strategy;test management;testrail;qtest;bug reporting;defect tracking;bug tracking,N/A,
+167,Business Process Modeling (BPMN),concept,concept,business,Business Analysis,bpmn;camunda;process modeling;business process modeling;workflow automation,,
+158,Data Governance & Quality,concept,concept,data,Database Management Systems,data governance; data quality; data catalog; data lineage; master data management; data observability; data reconciliation,N/A,
+188,Backend-as-a-Service,tool,cloud,web,Firebase,supabase;appwrite;parse server;backend as a service;baas;firestore,N/A,
+41,Power BI / Tableau,tool,tool,data,Data Analysis & Visualization,power bi;powerbi;tableau;looker;qlik;dax,,
+248,OpenGL / DirectX / Shaders,tool,library,graphics,Computer Graphics,opengl;directx;vulkan;webgl;three.js;threejs;shaders;glsl;hlsl;ray tracing,null,
+135,E-Commerce,concept,concept,business,,e-commerce;electronic commerce;online payment;e-business,,
+0182,CSS Preprocessors & UI Libraries,tool,library,web,HTML/CSS  ,sass;scss;less css;material ui;ant design;chakra ui,-,
+16,bash / shell scripting,tool,programming language,systems,Operating Systems  ,bash;shell scripting;shell script;powershell,,N/A
+112,Computer Vision / Image Processing,Concept,concept,ai,,computer vision;image processing;machine vision;digital images;image analysis,pattern recognition,
+122,UML / Software Modeling,concept,concept,software,,uml;software modeling;use case;use cases;system modeling,N/A,
+165,Application Servers & Middleware,tool,tool,systems,Web Development,tomcat;weblogic;websphere;jboss;wildfly;nginx;rabbitmq;ibm mq,,
+276,Business Process Improvement,concept,concept,business,Business Analysis,process improvement;six sigma;kaizen;process optimization;workflow optimization;operations management,lean,
+155,WordPress / CMS,tool,framework,web,Web Development,wordpress;woocommerce;elementor;shopify;magento;drupal;joomla;cms,,none
+103,Data Analysis & Visualization,concept,concept,data,,data analysis;data analytics;data visualization;information visualization;exploratory data analysis,visualization;reporting,N/A
+58, Cisco / CCNA,tool,certification,NETWORKING,Computer Networks,cisco; ccna; ccnp; ccie; packet tracer; mikrotik,-,
+143,Motion Graphics & Video Editing,concept,concept,design,,motion graphics;video editing;after effects;premiere pro,motion,none
+235,Quantum Computing,concept,concept,ai,Discrete Mathematics,quantum computing;quantum algorithms;qiskit;quantum;qubit,,none
+192,Helm / GitOps / OpenShift,tool,tool,cloud_devops,Kubernetes,argocd;argo cd;gitops;openshift;rancher,,
+31,Android / iOS SDK,tool,framework,mobile,Mobile Development,android development;ios development;android studio;xcode;android developer;ios developer,android;ios,N/A
+269,HR & Payroll Systems,tool,tool,business,ERP / Enterprise Systems,hris;payroll system;hr system;hr software;workday;successfactors;payroll,,
+43,scikit-learn,tool,library,ai,Machine Learning,scikit-learn;sklearn,,
+209,data center operations,concept,concept,systems,Virtualization,data center;datacenter;server rack;rack and stack;ups systems;data centre operations;data centre management;data centre infrastructure;data centre design,,none
+0242,Microprocessors,concept,concept,hardware,Computer Architecture,8086;arm cortex;risc-v;risc v;instruction set,N/A,
+214,Linux Distributions & Certifications,tool,certification,systems,Linux,debian;kali linux;rocky linux;rhce;rhcsa;lpic,-,
+131,Business Analysis,concept,concept,business,,business analysis;business processes;business process;business requirements;stakeholder management,,
+46, Kafka / Airflow,tool,tool,data,ETL / Data Pipelines,"kafka,airflow,apache airflow,nifi",,
+115,Linear Algebra & Calculus,concept,concept,math,,calculus;linear algebra;differential equations;matrices;numerical methods;numerical analysis;vector analysis,mathematics;derivative,
+260,Risk & Change Management,concept,concept,management,Project Management,change management;risk register;stakeholder analysis;risk mitigation;budgeting;gantt;ms project;microsoft project,,N/A
+211,ServiceNow / ITSM Tools,tool,tool,systems,IT Service Management (ITIL),servicenow;manageengine;manage engine;remedy;freshservice;jira service management;ticketing systems;ticketing system,,N/A
+5,C#,tool,programming language,programming,Object-Oriented Programming,c#;c sharp,,
+218,Reporting Tools (SSRS / SSAS / Looker Studio),TOOL,tool,data,Data Warehousing / BI,ssas;crystal reports;jasper reports;jasperreports;qlik sense;looker studio;data studio;metabase;superset;reporting services,null,
+272,E-Learning & LMS,tool,tool,business,Information Systems Management,lms;learning management system;learning management systems;moodle;blackboard;e-learning;elearning;scorm;instructional design,,N/A
+230,Vector Databases & RAG,tool,tool,AI,Generative AI / LLMs,vector database;vector databases;pinecone;faiss;chroma;weaviate;milvus;embeddings;rag;rag pipeline,,
+116,Discrete Mathematics,concept,concept,math,,discrete mathematics; discrete structures; boolean algebra; graph theory; combinatorics; set theory,null,
+35,Oracle Database,tool,database,data,Database Management Systems,oracle;oracle database;pl/sql;plsql;oracle apex,,none
+90,Digital Forensics,concept,concept,security,,computer forensics; digital forensics; network forensics,,
+73,Microsoft Dynamics,tool,tool,business,ERP / Enterprise Systems,dynamics 365;dynamics ax;navision;business central;d365;x++,-,
+264,Code Quality & Review,concept,concept,software,Software Engineering,code review;code reviews;clean code;refactoring;code refactoring;technical debt;coding standards;pair programming;solid principles;static code analysis,debugging,
+273, Digital Marketing & Social Media,concept,concept ,business,E-Commerce  ,DIGITAL MARKETING; SOCIAL MEDIA MARKETING; CONTENT MARKETING; EMAIL MARKETING; GOOGLE ADS; FACEBOOK ADS; PERFORMANCE MARKETING; PPC; MARKETING AUTOMATION; SOCIAL MEDIA CONTENT; SOCIAL MEDIA POSTS; SOCIAL MEDIA DESIGN; SOCIAL MEDIA MANAGEMENT; SOCIAL MEDIA CAMPAIGNS,social media;marketing;advertising,
+213,Storage Systems (SAN / NAS),tool,tool,systems,File Systems & Storage,san storage;nas storage;netapp;dell emc;storage area network;raid,null,
+227, A/B Testing & Experimentation,concept,concept,DATA,Statistics & Probability,a/b testing;a/b test;ab testing;experiment design;experimentation,N/A,none
+133,Information Systems Management,concept,concept,business,,management information systems; information systems management; enterprise information systems; it governance; information systems audit; information systems strategy; foundations of information systems; introduction to information systems; information systems fundamentals; introduction to is,information systems,
+11,Go,tool,programming language,programming,Programming Fundamentals,golang;go lang,,
+262,Performance & Load Testing,tool,tool,software,Software Testing & QA,jmeter;loadrunner;gatling;locust;performance testing;load testing;stress testing,-,N/A
+13,Assembly Language,tool,programming language,hardware,Computer Architecture,assembly language;assembly programming,N/A,
+162,CRM Systems,tool,tool,business,ERP / Enterprise Systems,"crm,salesforce,hubspot,zoho,customer relationship management",,
+88, Penetration Testing,concept,concept,security,,penetration testing;pentest;ethical hacking;vulnerability assessment;owasp,-,N/A
+71,SAP,tool,tool,business,ERP / Enterprise Systems,sap;sap abap;sap fico;s/4hana;sap hana;abap,null,none
+137,Computer Graphics,Concept,concept,graphics,,computer graphics; 2d graphics; 3d graphics; graphics pipeline; computer animation; 3d rendering; real-time rendering; ray tracing,rendering,
+212,Hardware Maintenance & PC Repair,concept,concept,hardware,IT Support & Troubleshooting,hardware maintenance;computer maintenance;pc repair;laptop repair;printers;pc assembly;computer hardware,,
+160,System Design & Architecture,Concept,concept,software,Software Engineering,system design;solution architecture;distributed system design;scalable architecture;system architecture;architectural patterns,,
+217,ETL Tools (ADF / SSIS / Informatica),tool,tool,data,ETL / Data Pipelines,azure data factory;informatica;talend;pentaho;datastage;fivetran,N/A,
+152,Entrepreneurship & Innovation,soft,soft skill,soft,,entrepreneurship; technology management,innovation,N/A
+48,Azure,tool,cloud,cloud_devops,Cloud Computing,azure;microsoft azure,,
+156,SEO & Web Analytics,tool,tool,web,Web Development,seo;technical seo;search engine optimization;google analytics;google tag manager,,none
+201,Identity & Access Management (SSO / MFA),concept,concept,security,Information Security & Cryptography,sso;single sign-on;openid;saml;ldap;keycloak;okta;multi-factor authentication;mfa;privileged access,-,none
+233,Knowledge Graphs & Semantic Web,concept,concept,ai,Artificial Intelligence,"knowledge graph,knowledge graphs,ontology,ontologies,semantic web,rdf,sparql",,
+78,Operating Systems,concept,concept,systems,,operating systems;operating system;process scheduling;cpu scheduling;deadlock,memory management,
+275,Customer Support & Success,concept,concept,business,Communication Skills,customer support;customer service;customer success;call center;client relationship;customer relations;complaint handling;client management;customer experience,,
+42,Pandas / NumPy,tool,library,data,Data Analysis & Visualization,pandas;numpy;scipy;matplotlib,-,
+64,Figma / Prototyping,tool,tool,design,UI/UX Design,figma;adobe xd;sketch;wireframes;wireframing;invision,-,
+95,Mobile Development,concept,concept,mobile,,mobile application;mobile applications;mobile apps;mobile app;mobile development;mobile programming;cross platform,null,none
+198,Incident Response & Threat Intelligence,CONCEPT,concept,security,Cybersecurity Operations (SIEM/SOC),threat intelligence;mitre att&ck;edr;xdr;soar;dfir,,none
+141,UI/UX Design,concept,concept,design,,ui/ux; ui ux; ux/ui; ui design; ux design; interaction design,prototyping;user experience;ui;ux,
+14, MATLAB,tool,programming language,math,Linear Algebra & Calculus,matlab,,
+154,Knowledge Management,concept,concept,BUSINESS,,knowledge management;knowledge management systems;knowledge repositories;organizational learning,,
+18, XML,tool,markup language,web,Web Development,xml,-,
+202,PKI / SSL / TLS,concept,concept,SECURITY,Information Security & Cryptography,pki;ssl;tls;ssl certificates;x.509,N/A,
+169,Microsoft 365 / Exchange,tool,tool,systems,Windows Server / Active Directory,MICROSOFT EXCHANGE;EXCHANGE SERVER;MICROSOFT 365;INTUNE;SHAREPOINT,,
+221, Graph / Wide-Column / Key-Value Databases,tool,database,data,NoSQL / Distributed Databases,CASSANDRA;NEO4J;GRAPH DATABASE;GRAPH DATABASES;DYNAMODB;COUCHDB;COUCHBASE;HBASE;COSMOS DB,null,
+52,Git / Version Control,tool,tool,software,Software Engineering,git;github;gitlab;bitbucket;version control,,
+249,UX Research & Usability,concept,concept,design,UI/UX Design,user research;ux research;usability testing;user testing;personas;user journey;user flows;heuristic evaluation;information architecture;card sorting,,none
+244,PLC / SCADA / Industrial Automation,tool,tool,hardware,Embedded Systems & IoT,plc;scada;siemens s7;allen bradley;industrial automation;hmi;profibus;modbus;ladder logic;dcs;industrial systems,,N/A
+89,Cybersecurity Operations (SIEM/SOC),concept,concept ,security,,siem;soc;incident response;threat detection;threat hunting,,
+176,Visual Basic / VB.NET,tool,programming language,programming,Object-Oriented Programming,visual basic;vb.net;vba,,
+208,Structured Cabling & ELV Systems,tool,tool,networking,Computer Networks,structured cabling;elv;extra low voltage;cctv;surveillance cameras;access control systems;fire alarm;light current;public address,,
+163,Backup & Disaster Recovery,concept,concept,systems,Network Administration,disaster recovery;backup solutions;backup and recovery;veeam;business continuity,,none
+210, Endpoint & Patch Management,tool,tool,systems,Windows Server / Active Directory,sccm;configuration manager;endpoint management;patch management;wsus;mdm;endpoint protection;asset management,-,
+87,Information Security & Cryptography,concept,concept ,security,,"information security,cryptography,encryption,computer security,software security,secure coding,information assurance,security policies,cyber security,cybersecurity,xss,csrf,sql injection,burp suite,oauth,identity management,application security,iam",authentication;access control;privacy;security,
+223,Data Lakes & Lakehouse,concept,concept,data,Big Data,"lakehouse,delta lake,iceberg,parquet,hive,hdfs",null,
+117,Optimization / Operations Research,concept,concept,math,,operations research;operation research;linear programming;simplex;monte carlo;simulation and modeling;mathematical programming,optimization,
+146,File Systems & Storage,concept,concept,systems,,FILE SYSTEMS;FILE STRUCTURES;STORAGE TECHNOLOGIES;FILE MANAGEMENT,file organization,
+216,dbt / Data Transformation,tool,tool,data,ETL / Data Pipelines,dbt;data build tool;data transformation,null,
+234,Expert Systems & Soft Computing,concept,concept,ai,Artificial Intelligence,expert system;fuzzy logic,-,N/A
+164,Telecommunications & Wireless,concept,concept,networking,Computer Networks,telecommunications;rf engineering;4g;5g;lte;fiber optics;optical fiber;gsm;telecommunication,telecom,
+126,Blockchain,concept,concept,software,,blockchain;smart contracts;cryptocurrency,null,
+222,SQLite / MariaDB / Embedded Databases,tool,database ,DATA,Database Management Systems,sqlite;room database,null,
+178,PL/SQL,tool,programming language,data,Database Management Systems,stored procedures;stored procedure;pl/sql;plsql;pl sql;oracle pl/sql,,
+72,Oracle ERP,tool,tool,business,ERP / Enterprise Systems,oracle erp;oracle fusion;oracle ebs;oracle e-business,null,none
+196,Firewalls & IDS/IPS,tool,tool,security,Network Security,checkpoint;check point;ids/ips;intrusion prevention;waf;firewall;firewalls;sophos;pfsense;sonicwall;cisco asa,,
+231,Computer Vision Tasks & Libraries,tool,library,ai,Computer Vision / Image Processing,"opencv,yolo,object detection,image segmentation,image classification,face recognition,ocr,optical character recognition",-,
+191,Monitoring & Observability,tool,tool,CLOUD_DEVOPS,Network Administration,prometheus; grafana; zabbix; nagios; prtg; datadog; new relic; elk stack; logstash; observability; splunk,,none
+206,Wi-Fi & Wireless LAN,tool,tool,networking,Computer Networks,wi-fi;wifi;wlan;wireless lan;access points;wireless site survey;wireless networks;wireless network;wireless networking,,
+82,Computer Networks,concept,concept,NETWORKING,,computer networks;computer network;tcp/ip;osi model;osi;network layer;routing;data communications;data communication;network protocols;network design;network analysis and design;socket programming;network programming;lan;wan;vlan;dns;dhcp;subnetting;transmission media;multiplexing;data transmission;mobile networks;wireless networks;cellular systems;network fundamentals,wireless;sockets;networking;network,
+271,Healthcare IT (HL7 / FHIR),concept,concept,business,Information Systems Management,hl7; fhir; ehr; emr; pacs; dicom; health information systems; hospital information system,,none
+96,Database Design,Concept,concept,data,,database design; relational model; entity relationship; er model; normalization; relational database; relational algebra; data modeling; data models; data modelling; erwin,null,N/A
+134,Decision Support Systems,Concept,concept,business,,decision support;decision-making models;decision analysis,-,N/A
+263,Security Testing (SAST / DAST),tool,tool,security,Software Testing & QA,sast; dast; sonarqube; static analysis; dynamic analysis; snyk; checkmarx; fortify; owasp zap,,none
+286,Other Foreign Languages,soft,soft skill,soft,,german;french;german language;french language;italian;spanish language,,
+138,Multimedia & Game Development,concept,concept,graphics,,multimedia; game development; game programming; game design; audio and video,animation,none
+101,Big Data,concept,concept,data,,big data;data lake;data lakes,N/A,
+195,Cloud & Container Security,Concept,concept,security,Network Security,cloud security;zero trust;devsecops;container security;kubernetes security,N/A,
+199,Malware Analysis & Reverse Engineering,concept,concept,security,Digital Forensics,malware analysis;reverse engineering;malware;ida pro;ghidra;binary analysis,,N/A
+270,Banking & FinTech Systems,concept,concept,business,ERP / Enterprise Systems,core banking;fintech;temenos;swift messaging;mobile wallet;open banking;emv;pos systems,payments,
+180,Desktop Application Development,concept,concept ,software,Software Engineering,desktop application;desktop applications;wpf;winforms;windows forms;javafx;qt framework;pyqt;tkinter;electron,,
+265,Concurrency & Multithreading,Concept,concept,programming,Operating Systems,multithreading;multi-threading;concurrency;concurrent programming;synchronization;semaphores,threads,N/A
+9,PHP,Tool,programming language,web,Web Development,php,,
+108,Reinforcement Learning,CONCEPT,concept ,ai,,reinforcement learning,,
+54,Terraform / Ansible,tool,tool,cloud_devops,Cloud Computing,terraform;ansible;infrastructure as code;puppet,-,
+28,Laravel,tool,framework,web,Web Development,laravel,null,none
+194,GitHub / GitLab / Bitbucket,tool,tool,software,Git / Version Control,svn;subversion;mercurial,null,none
+61,API Testing / Postman,tool,tool,software,Software Testing & QA  ,postman;api testing;soapui,null,
+93, REST / Web Services / APIs,concept,concept,web,,web services; restful; rest api; rest apis; restful apis; api development; api integration; soap; apis,rest;api;json;ajax,
+33,PostgreSQL,Tool,database ,data,Database Management Systems,postgresql;postgres,-,none
+268,Accounting & Finance Systems,tool,tool,business,ERP / Enterprise Systems,accounting software;quickbooks;financial reporting;accounts payable;accounts receivable;general ledger;e-invoicing;zatca;financial systems;oracle financials;accounting module;accounting modules;accounting cycle;accounting systems,accounting;finance,
+136,GIS / Spatial Data,concept,concept,data,,geographical information;gis;spatial data;spatial analysis,null,
+23,Angular,tool,framework,web,Web Development,angular;angularjs;mean stack,,
+63,Jira / Issue Tracking,tool,tool,management,Project Management,jira;trello;confluence;azure boards,null,
+280,Attention to Detail,soft,soft skill,soft,,attention to detail;detail-oriented;detail oriented;meticulous,null,none
+232,Speech & Audio Processing,concept,concept,ai,Signal Processing,text to speech;speech synthesis;audio processing;voice assistant;whisper,N/A,N/A
+245,RTOS & Embedded Linux,tool,tool,hardware,Embedded Systems & IoT,rtos;freertos;zephyr;embedded linux;yocto;device drivers;linux kernel;bootloader;uart;i2c;can bus,,
+178,PL/SQL,tool,programming language,data,Database Management Systems,stored procedures;stored procedure;pl/sql;plsql;pl sql;oracle pl/sql,,
+225,Jupyter / Notebooks,TOOL,tool,DATA,Data Analysis & Visualization,jupyter;jupyter notebook;google colab;colab;kaggle;anaconda,,
+174,Functional Programming (Haskell / Lisp),concept,concept,programming,Programming Fundamentals,"functional programming,haskell,lisp,clojure,erlang,elixir,f#,ocaml",,N/A
+36,MongoDB,tool,database,data,NoSQL / Distributed Databases,mongodb;mern;mern stack;mean stack,,N/A
+179,PHP Frameworks,tool,framework,web,Web Development,symfony;codeigniter;cakephp;yii,,
+168,Low-Code / RPA & Automation,tool,tool,business,Business Analysis  ,power apps;power automate;power platform;uipath;rpa;low code;no code,null,none
+121,Requirements Engineering,concept,concept,software,,requirements engineering;requirements elicitation;requirements analysis;requirements gathering;software requirements;brd;srs;frd;system requirements specification;system requirements specifications;gather requirements;gathering requirements;customer requirements;document requirements,,
+237,Simulation & Modeling,concept,concept,math,Optimization / Operations Research,modeling and simulation;discrete event simulation;simulink;anylogic;system dynamics,simulation,
+20,Verilog / VHDL,tool,programming language,hardware,Digital Logic / Hardware,verilog;vhdl;fpga,-,
+197,Vulnerability Management,tool,tool,security,Penetration Testing,vulnerability management;nessus;qualys;openvas;nmap;metasploit;vapt;vulnerability scanning,,
+45,Hadoop / Spark,Tool,framework,data,Big Data,hadoop;pyspark;apache spark;databricks,spark;snowflake,N/A
+69,Arduino / Raspberry Pi,tool,tool,HARDWARE,Embedded Systems & IoT,arduino;raspberry pi;esp32;stm32,,
+77,Algorithms & Complexity,concept,concept,programming,,algorithm design;algorithms analysis;analysis of algorithms;analysis and design of algorithms;dynamic programming;divide and conquer;np-completeness;computational complexity;sorting and searching;graph algorithms,algorithms;complexity,
+113,Information Retrieval,concept,concept,ai,,information retrieval;search engines,N/A,
+282,Presentation & Public Speaking,soft,soft skill,soft,,public speaking;technical presentations,,
+12,scala,tool,programming language,programming,Programming Fundamentals,scala,N/A,N/A
+56,Windows Server / Active Directory,tool,tool,systems,Network Administration,windows server; active directory; mcsa; mcse; group policy,null,
+189,gRPC & Messaging,tool,tool,software,Microservices,grpc;protobuf;activemq;message queue;message queues;message broker,,none
+226,Data Visualization Libraries,tool,library,DATA,Data Analysis & Visualization,seaborn; plotly; d3.js; d3js; ggplot; ggplot2; streamlit,,
+10,Kotlin / Swift,tool,programming language,mobile,Mobile Development,kotlin;swift;swiftui,null,
+219,Dimensional Modeling (Star Schema),concept,concept,data,Data Warehousing / BI,dimensional modeling;dimensional modelling;star schema;snowflake schema;fact table;dimension tables;kimball;data vault,-,
+238,Numerical Methods,concept,concept,math,Linear Algebra & Calculus  ,numerical computing;finite element;interpolation;numerical optimization,N/A,
+30,Flutter / React Native,tool,framework,mobile,Mobile Development,flutter;react native;dart;xamarin;ionic;maui;kotlin multiplatform,N/A,
+40,Microsoft Office,tool,tool,business,Business Analysis,microsoft office;ms office;office 365;powerpoint,-,none
+105,Statistics & Probability,concept,concept,data,,statistics;statistical analysis;statistical methods;statistical inference;probability;hypothesis testing;random variables,regression,N/A
+57,Virtualization,tool,tool,systems,Operating Systems,vmware;hyper-v;virtualization;virtual machines;proxmox,,N/A
+251,Design Systems & Interaction Design,concept,concept,design,UI/UX Design,design system; design systems; style guide; component library; material design; human interface guidelines,null,N/A
+22,React,tool,framework,web,Web Development,react;reactjs;react.js;next.js;nextjs;redux;mern;mern stack,N/A,none
+92,Web Development,concept,concept,web,,web development; web design; web applications; web application; web programming; websites; front-end development; frontend development; backend development; full stack development; responsive design; web technologies,web;web-based,N/A
+183,Build Tools & Bundlers,tool,tool,web,Web Development,webpack;vite;babel;npm;yarn;gulp;grunt;maven;gradle,null,
+246,ROS / Robot Programming,tool,framework,ai,Robotics,ros2;robot operating system;gazebo;slam;path planning;motion planning;kinematics,-,
+60,Selenium / Test Automation,tool,tool,software,Software Testing & QA,selenium;test automation;automation testing;cypress;playwright;appium;junit;testng;cucumber;katalon,,
+266,systems programming & memory management,concept,concept,programming,Operating Systems,systems programming;low-level programming;kernel development;system calls,pointers,N/A
+173,Objective-C,tool,programming language,mobile,Mobile Development  ,objective-c;objective c,,none
+0091,cloud computing,concept,concept,cloud_devops,,cloud computing;cloud platforms;cloud services;serverless;lambda functions;cloud environments;cloud environment;cloud deployment;cloud infrastructure;cloud solutions,cloud,
+37,Redis,tool,database,data,NoSQL / Distributed Databases,redis,,none
+0157,Elasticsearch / Search Engines,tool,database,data,NoSQL / Distributed Databases,elasticsearch;elastic search;solr;opensearch;kibana,,
+3,C++,tool,programming language,programming,Object-Oriented Programming,"c++,cpp",,
+53,CI/CD,tool,tool,cloud_devops,Software Engineering,ci/cd; ci cd; jenkins; github actions; gitlab ci; azure devops; ci/cd pipelines,devops,
+252,Branding & Typography,concept,concept,design,Graphic Design,brand identity;visual identity;corporate identity;print design;offset printing;layout design,null,none
+190,Serverless / Cloud Functions,concept,concept,cloud_devops,Cloud Computing,aws lambda;azure functions;cloud functions,,
+49,Google Cloud,tool,cloud,cloud_devops,Cloud Computing,"gcp,google cloud",-,
+159,MLOps / Model Deployment,concept,concept,ai,Machine Learning,"mlops,model deployment,mlflow,kubeflow,model serving",-,
+254,Illustration & Digital Art,concept,concept,design,Graphic Design,illustration;digital art;digital painting;procreate;vector graphics;concept art;character design;storyboarding;storyboard,,
+142,Graphic Design,Concept,concept,design,,graphic design;visual design;typography;logo design;packaging design;visual communication,branding;graphic,
+224,Statistical Software (SPSS / SAS / Stata),tool,tool,data,Statistics & Probability,spss;sas;stata;minitab;eviews,null,
+97,Database Management Systems,concept,concept,data,,database systems; database management; dbms; databases; database administration; concurrency control,transaction;database,N/A
+184,State Management Libraries,tool,library,web,Web Development,mobx;bloc;zustand;ngrx;riverpod,,
+76,Data Structures,concept,concept,programming,,data structures;data structure;linked lists;stacks and queues,hashing;stacks;queues,none
+19,Prolog / Logic Programming,tool,programming language ,ai,Artificial Intelligence,prolog;logic programming,null,
+240,Graph Theory & Combinatorics,Concept,concept,math,Discrete Mathematics,network flow;combinatorial optimization,N/A,none
+161,Unit Testing Frameworks,tool,library,software,Software Testing & QA,pytest;nunit;xunit;jest;mocha;test driven development;tdd,null,none
+81,Embedded Systems & IoT,concept,concept,hardware,,embedded systems;embedded system;microcontrollers;internet of things;iot;real-time systems;real time systems;pervasive computing;firmware,sensors,none
+145,Compilers & Language Design,concept,concept,systems,,"compiler,compilers,lexical analysis,parsing,programming language design,automata,formal languages,turing machines,language theory",,
+0220,Streaming & Real-Time Processing,concept,concept,data,Big Data  ,apache flink;flink;spark streaming;kafka streams;stream processing;real-time processing;event streaming;kinesis,,N/A
+100,ETL / Data Pipelines,concept,concept,data,,etl;elt;data pipeline;data pipelines;data integration;data migration;data engineering,,
+229,Feature Engineering & Model Evaluation,concept,concept,ai,Machine Learning,feature engineering;model evaluation;cross validation;hyperparameter tuning;model selection;ensemble methods;xgboost;lightgbm;random forest;gradient boosting;svm;decision trees;feature selection,null,
+125,Microservices,concept,concept,software,,microservices; service-oriented architecture; soa,,
+236,Bioinformatics & Health Informatics,concept,concept,data,Statistics & Probability,bioinformatics;computational biology;genomics;sequence alignment;biomedical;medical imaging;health informatics,-,
+284,Mentoring & Training,soft,soft skill,soft,,mentoring;mentorship;coaching;teaching;knowledge transfer;lecturing;train junior;client training;train users;training users;train clients;user training,training,none
+281,Creativity & Innovation,soft,soft skill,soft,,creativity;innovative thinking;out-of-the-box;out of the box;design thinking,,N/A
+118,Signal Processing,concept,concept,math,,signal processing;signals and systems;digital signal processing,N/A,
+86,Network Security,Concept,concept,security,,network security; firewall; firewalls; intrusion detection; vpn; network attacks; fortinet; fortigate; palo alto,-,
+2,Java,tool,programming language,programming,Object-Oriented Programming,java;core java,N/A,
+114,Robotics,concept,concept,ai,,robotics;robot systems;computational robotics;robotic systems,,
+267,Supply Chain & WMS Systems,Concept,concept,business,ERP / Enterprise Systems,wms;warehouse management;supply chain;scm;logistics;inventory management;procurement;demand planning,N/A,N/A
+175,Julia,tool,programming language,data,Statistics & Probability,julia lang;julia language,,N/A
+258,Kanban / SAFe,concept,concept,management,Agile / Scrum,safe framework; scaled agile; sprint planning; sprint; retrospective; daily standup,null,none
+200,GRC & Compliance (ISO 27001 / GDPR),concept,concept,security,Information Security & Cryptography,iso 27001;iso27001;grc;gdpr;pci dss;nist framework;soc 2;information security audit;regulatory compliance,compliance;audit;risk assessment,
+11,Go,tool,programming language,programming,Programming Fundamentals,golang;go lang,,
+0185,Web Accessibility & Performance,concept,concept,web,Web Development,WCAG;WEB ACCESSIBILITY;CORE WEB VITALS;LIGHTHOUSE;WEB PERFORMANCE,accessibility,none
+166,CAD / Engineering Design Tools,tool,tool,hardware,Digital Logic / Hardware,autocad;solidworks;catia;altium;proteus;multisim,-,
+193,CI/CD Tools (Jenkins / GitHub Actions),tool,tool,cloud_devops,CI/CD,circleci;bamboo;teamcity,null,
+1,Python,tool,programming language,programming,Programming Fundamentals,python,N/A,
+55,Linux,tool,tool,systems,Operating Systems,linux; unix; ubuntu; red hat; rhel; centos,N/A,
+29,jQuery / Bootstrap / Tailwind,tool,framework,web,Web Development,jquery;bootstrap;tailwind;tailwind css,,
+207,Load Balancing & Network Automation,tool,tool,networking,Network Administration,sd-wan;load balancer;load balancers;f5;netscaler;network automation;netmiko,,N/A
+50,Docker / Containers,tool,tool,cloud_devops,Cloud Computing,docker;containerization;containers,container,
+21,Node.js,tool,framework,web,Web Development,node.js; nodejs; node js; nestjs; express.js; expressjs; mern; mern stack; mean stack,null,
+177,COBOL / Legacy Mainframe,tool,programming language,systems,Operating Systems,cobol;mainframe;as400;jcl,null,N/A
+34,Microsoft SQL Server,tool,database,data,Database Management Systems,sql server;mssql;ssrs;ssis,-,
+172,Perl / Lua / Scripting Languages,tool,programming language,programming,Programming Fundamentals,perl;lua;tcl,,
+8,SQL,tool,programming language,data,Database Management Systems,sql;structured query language;t-sql;sql queries,queries,
+48,Azure,tool,cloud,cloud_devops,Cloud Computing,azure;microsoft azure,,
+107,Machine Learning,CONCEPT,concept,ai,,machine learning;supervised learning;unsupervised learning;neural network;neural networks;deep learning;computer learning;pattern classification,pattern recognition,
+98,NoSQL / Distributed Databases,concept,concept,data,,nosql;distributed database;object database;object-relational,-,N/A
+111,Natural Language Processing,concept,concept ,AI,,natural language processing; nlp; speech processing,natural language;speech recognition;text mining,
+70,Odoo,tool,tool,business,ERP / Enterprise Systems,odoo; odoo erp; odoo development; odoo implementation,,
+130,Management Fundamentals,concept,concept,management,,fundamentals of management;organizational behavior;business administration;principles of management,null,N/A
+259,PMP / PRINCE2 / PMI,tool,certification,management,Project Management,pmi;capm;pmi-acp;csm;psm,,
+151,Professional Ethics & Law,soft,soft skill,soft,,professional ethics;intellectual property;copyright;computer law;professional responsibility;computers and ethics,ethics;ethical;legal,
+27,.NET / ASP.NET,Tool,framework,web,Web Development,.net;asp.net;dotnet;.net core;asp.net core;entity framework;ado.net;blazor,,
+94,GraphQL,concept,concept,web,,graphql,,
+149,Teamwork & Leadership,soft,soft skill,SOFT,,teamwork;leadership;team work;group work;team player;team collaboration;team leadership;team supervision;supervise team;lead a team;leading a team;team management,,
+120,Software Engineering,concept,concept,software,,software engineering;software process;software development;software design;software maintenance;software architecture;design patterns;software reuse;component-based;formal methods,null,
+139,Virtual / Augmented Reality,CONCEPT,concept,graphics,,virtual reality; augmented reality; immersive,null,
+170,Rust,tool,programming language,programming,Programming Fundamentals,rust; rust lang,null,
+203,Cybersecurity Certifications,tool,certification,security,Information Security & Cryptography,ceh; cissp; comptia security+; security+; oscp; cism; cisa; gsec,,
+148,Technical Communication,soft,soft skill,soft,,technical writing;report writing;technical reports;technical documentation;api documentation;swagger;openapi;confluence;user manuals;specification documents,documentation,
+278,Time Management & Organization,soft,soft skill,soft,,time management;prioritization;multitasking;organizational skills,,
+257,Product Management,concept,concept,management,Management Fundamentals,product management;product roadmap;roadmap;backlog;user stories;user story;product strategy;okrs;okr;go-to-market;product owner;mvp,-,N/A
+132,ERP / Enterprise Systems,concept,concept,business,,erp;enterprise resource planning;erp implementation;erp systems;erpnext,enterprise systems,
+250,Wireframing & Design Tools,tool,tool,design,UI/UX Design,wireframe;balsamiq;axure;mockups;mockup;miro;framer,,
+153,English Language,soft,soft skill,soft,,english language;fluent english;english b2;english proficiency,english,

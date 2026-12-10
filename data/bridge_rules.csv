@@ -1,0 +1,115 @@
+﻿rule_type,rule_key,rule_value,notes
+PARAMETER,min_match_strength,0.5,A course-skill match is kept only if match_strength >= this
+parameter,weak_only_formula,"0.2 * min(weak_hits, 3)",Strength when only weak aliases are found in a description
+parameter,weight_formula,weight = match_strength * evidence_weight,Final weight of a course-skill row
+evidence_weight,course_name,1.0,Skill found in the course name
+evidence_weight,source_text,1.0,Skill found in a real (source) description
+evidence_weight,borrowed_text,0.85,Description borrowed from a real course
+evidence_weight,generated_text,0.5,Description generated for a synthetic course
+evidence_weight,assumed_typical,0.5,Tool assumed from the course type (see tool_assumption rules)
+assumed_tool_strength,assumed_typical,0.6,match_strength given to an assumed tool
+course_type_factor,compulsory,1.0,Relative importance of a course by type in program coverage
+course_type_factor,elective,0.6 ,Relative importance of a course by type in program coverage
+course_type_factor,project,0.3,Relative importance of a course by type in program coverage
+parameter,min_jobs_per_role,8,Roles with fewer job postings use the manual prior instead of data_fit
+parameter,data_fit_formula,0.7 * concept_fit + 0.3 * tool_fit,"Relevance of a role to a program, lift-weighted against overall demand"
+PARAMETER,primary_threshold,0.50,data_fit >= this -> primary
+parameter,secondary_threshold,0.40,data_fit >= this -> secondary; below -> weak
+PARAMETER,prior_primary_top_n,3,"In the manual prior list the first 3 roles are primary, the rest secondary"
+tool_assumption,^(computer )?programming( ?-? ?\(?1\)?)?$|programming fundamentals|fundamentals of programming|introduction to programming|structured programming|computer programming ?-? ?1|advanced computer programming,C++,"typical: first programming course taught in C++ (confirmed by the project owner for his faculty, not checked per university)"
+tool_assumption, object.oriented programming|computer programming ?-? ?[23]|^oop,C++;Java,typical: OOP taught in C++ or Java (not checked per university)
+tool_assumption,data structure,C++,typical: data structures taught in C++ (not checked per university)
+tool_assumption,^(introduction to )?database(s| systems| management systems| application programming)?( ?-? ?\(?1\)?)?$|database systems|databases?$|database management|database application|advanced database,SQL,typical: database courses include SQL
+tool_assumption,web design|web programming|web application|web development|internet computing|web-based,HTML/CSS;JavaScript,typical: web courses use HTML/CSS and JavaScript
+tool_assumption,machine learning|data science|neural networks|deep learning|pattern recognition|data mining|big data analysis|^artificial intelligence|advanced artificial intelligence,Python,typical: ML / data courses use Python
+tool_assumption,^operating systems?( ?-? ?\(?[12]\)?)?$|^advanced operating systems,Linux,typical: OS labs use Linux
+tool_assumption,numerical|scientific programming|modeling & simulation|scientific computing,MATLAB,typical: numerical / scientific courses use MATLAB
+no_skill_reason,project_or_training,graduation project|capstone|field training|^project$|^project \(|training,Course name regex
+NO_SKILL_REASON,selected_topics,selected topics|advanced selected,Course name regex
+no_skill_reason,non_technical,psycholog|sociolog|politic|humanit|societal|human rights|corruption|islamic|economic|physics|hand drawing|history of computing|english|chemistry|accounting|economics,Course name regex
+text_cleaning,predicate calculus,,Phrase removed from text before matching (known false positives)
+text_cleaning, lambda calculus,,Phrase removed from text before matching (known false positives)
+text_cleaning, mobile operating systems?,,Phrase removed from text before matching (known false positives)
+text_cleaning,network requirements analysis,,Phrase removed from text before matching (known false positives)
+text_cleaning,"[a-z]{2,4}\s?\d{3}\.?\s*probability\s*&\s*statistics",,Phrase removed from text before matching (known false positives)
+text_cleaning, embedded systems design,,Phrase removed from text before matching (known false positives)
+text_cleaning,concurrent systems design, ,Phrase removed from text before matching (known false positives)
+text_cleaning,batch normalization,,Phrase removed from text before matching (known false positives)
+text_cleaning,dynamic databases, ,Phrase removed from text before matching (known false positives)
+text_cleaning,map-?reduce queries,,Phrase removed from text before matching (known false positives)
+text_cleaning,storage technologies,,Phrase removed from text before matching (known false positives)
+program_role_prior, CS|Software Engineer,primary ,"program_code=CS, rank=1 (manual estimate by the project owner)"
+program_role_prior,CS|Backend Developer,primary ,"program_code=CS, rank=2 (manual estimate by the project owner)"
+program_role_prior, CS|Machine Learning / AI Engineer,primary,"program_code=CS, rank=3 (manual estimate by the project owner)"
+program_role_prior, CS|Full Stack Developer,secondary,"program_code=CS, rank=4 (manual estimate by the project owner)"
+PROGRAM_ROLE_PRIOR,CS|Data Scientist,secondary,"program_code=CS, rank=5 (manual estimate by the project owner)"
+program_role_prior,CS|Data Engineer,secondary ,"program_code=CS, rank=6 (manual estimate by the project owner)"
+program_role_prior,CS|Frontend Developer,secondary,"program_code=CS, rank=7 (manual estimate by the project owner)"
+program_role_prior,CS|Mobile Developer,secondary,"program_code=CS, rank=8 (manual estimate by the project owner)"
+program_role_prior, CS|Game / Multimedia Developer,secondary,"program_code=CS, rank=9 (manual estimate by the project owner)"
+program_role_prior,CS|Cybersecurity Specialist,secondary,"program_code=CS, rank=10 (manual estimate by the project owner)"
+program_role_prior,IS|Business / Systems Analyst,primary,"program_code=IS, rank=1 (manual estimate by the project owner)"
+program_role_prior,IS|Data Analyst,primary,"program_code=IS, rank=2 (manual estimate by the project owner)"
+program_role_prior,IS|Database Administrator,primary,"program_code=IS, rank=3 (manual estimate by the project owner)"
+program_role_prior,IS|Data Engineer,secondary,"program_code=IS, rank=4 (manual estimate by the project owner)"
+program_role_prior,IS|Software Engineer,secondary,"program_code=IS, rank=5 (manual estimate by the project owner)"
+PROGRAM_ROLE_PRIOR,IS|Backend Developer,secondary,"program_code=IS, rank=6 (manual estimate by the project owner)"
+program_role_prior,IS|Project Manager,secondary,"program_code=IS, rank=7 (manual estimate by the project owner)"
+program_role_prior, IS|QA / Test Engineer,secondary,"program_code=IS, rank=8 (manual estimate by the project owner)"
+program_role_prior,IT|Network Engineer,primary,"program_code=IT, rank=1 (manual estimate by the project owner)"
+program_role_prior,IT|System / IT Administrator,primary,"program_code=IT, rank=2 (manual estimate by the project owner)"
+program_role_prior,IT|Cybersecurity Specialist,primary,"program_code=IT, rank=3 (manual estimate by the project owner)"
+program_role_prior,IT|DevOps / Cloud Engineer,secondary,"program_code=IT, rank=4 (manual estimate by the project owner)"
+program_role_prior,IT|Full Stack Developer,secondary,"program_code=IT, rank=5 (manual estimate by the project owner)"
+program_role_prior,IT|Frontend Developer,secondary,"program_code=IT, rank=6 (manual estimate by the project owner)"
+program_role_prior,IT|Backend Developer,secondary ,"program_code=IT, rank=7 (manual estimate by the project owner)"
+program_role_prior,IT|QA / Test Engineer,secondary,"program_code=IT, rank=8 (manual estimate by the project owner)"
+program_role_prior,IT|UI/UX Designer,secondary,"program_code=IT, rank=9 (manual estimate by the project owner)"
+program_role_prior,IT|Game / Multimedia Developer,secondary,"program_code=IT, rank=10 (manual estimate by the project owner)"
+program_role_prior,SE|Software Engineer,primary,"program_code=SE, rank=1 (manual estimate by the project owner)"
+program_role_prior,SE|Backend Developer,primary,"program_code=SE, rank=2 (manual estimate by the project owner)"
+program_role_prior,SE|Full Stack Developer,primary,"program_code=SE, rank=3 (manual estimate by the project owner)"
+program_role_prior,SE|Frontend Developer,secondary,"program_code=SE, rank=4 (manual estimate by the project owner)"
+program_role_prior, SE|Mobile Developer,secondary,"program_code=SE, rank=5 (manual estimate by the project owner)"
+program_role_prior,SE|QA / Test Engineer,secondary ,"program_code=SE, rank=6 (manual estimate by the project owner)"
+program_role_prior,SE|DevOps / Cloud Engineer,secondary,"program_code=SE, rank=7 (manual estimate by the project owner)"
+program_role_prior,SE|Project Manager,secondary,"program_code=SE, rank=8 (manual estimate by the project owner)"
+PROGRAM_ROLE_PRIOR,CSY|Embedded / IoT Engineer,primary,"program_code=CSY, rank=1 (manual estimate by the project owner)"
+program_role_prior,CSY|System / IT Administrator,primary ,"program_code=CSY, rank=2 (manual estimate by the project owner)"
+program_role_prior,CSY|Network Engineer,primary,"program_code=CSY, rank=3 (manual estimate by the project owner)"
+PROGRAM_ROLE_PRIOR,CSY|Software Engineer,secondary,"program_code=CSY, rank=4 (manual estimate by the project owner)"
+program_role_prior,CSY|DevOps / Cloud Engineer,secondary,"program_code=CSY, rank=5 (manual estimate by the project owner)"
+program_role_prior,CSY|Cybersecurity Specialist,secondary,"program_code=CSY, rank=6 (manual estimate by the project owner)"
+program_role_prior,AI|Machine Learning / AI Engineer,primary,"program_code=AI, rank=1 (manual estimate by the project owner)"
+program_role_prior,AI|Data Scientist,primary,"program_code=AI, rank=2 (manual estimate by the project owner)"
+program_role_prior,AI|Data Engineer,primary,"program_code=AI, rank=3 (manual estimate by the project owner)"
+program_role_prior,AI|Software Engineer,secondary ,"program_code=AI, rank=4 (manual estimate by the project owner)"
+program_role_prior,AI|Backend Developer,secondary,"program_code=AI, rank=5 (manual estimate by the project owner)"
+program_role_prior,SCO|Data Scientist,primary,"program_code=SCO, rank=1 (manual estimate by the project owner)"
+program_role_prior,SCO|Machine Learning / AI Engineer,primary,"program_code=SCO, rank=2 (manual estimate by the project owner)"
+PROGRAM_ROLE_PRIOR,SCO|Data Analyst,primary,"program_code=SCO, rank=3 (manual estimate by the project owner)"
+program_role_prior,SCO|Software Engineer,secondary,"program_code=SCO, rank=4 (manual estimate by the project owner)"
+program_role_prior,SCO|Data Engineer,secondary,"program_code=SCO, rank=5 (manual estimate by the project owner)"
+PROGRAM_ROLE_PRIOR,IT|Technical Support Engineer,secondary,"program_code=IT, rank>=11 (manual estimate by the project owner)"
+program_role_prior,IT|Telecom Engineer,secondary,"program_code=IT, rank>=12 (manual estimate by the project owner)"
+program_role_prior,CSY|Industrial Automation / PLC Engineer,secondary,"program_code=CSY, rank>=7 (manual estimate by the project owner)"
+program_role_prior,CSY|Telecom Engineer,secondary,"program_code=CSY, rank>=8 (manual estimate by the project owner)"
+program_role_prior,AI|AI Researcher / Research Scientist,secondary,"program_code=AI, rank>=6 (manual estimate by the project owner)"
+program_role_prior,AI|MLOps Engineer,secondary,"program_code=AI, rank>=7 (manual estimate by the project owner)"
+program_role_prior,SCO|AI Researcher / Research Scientist,secondary,"program_code=SCO, rank>=6 (manual estimate by the project owner)"
+program_role_prior,IS|Data Architect / Modeler,secondary,"program_code=IS, rank>=9 (manual estimate by the project owner)"
+program_role_prior,CS|MLOps Engineer,secondary,"program_code=CS, rank>=11 (manual estimate by the project owner)"
+program_role_prior,CSY|Industrial Automation / PLC Engineer,secondary,"program_code=CSY, rank>=7 (manual estimate by the project owner)"
+program_role_prior,CS|Mobile Developer,secondary,"program_code=CS, rank=8 (manual estimate by the project owner)"
+program_role_prior,CSY|DevOps / Cloud Engineer,secondary,"program_code=CSY, rank=5 (manual estimate by the project owner)"
+generic_label,information technology (it),ignore,Wuzzuf label for the field not a skill
+generic_label,computer science,ignore,Wuzzuf label for the field not a skill
+generic_label,engineering,ignore,Wuzzuf label for the field not a skill
+generic_label,design,ignore,Wuzzuf label for the field not a skill
+generic_label,development,ignore,Wuzzuf label for the field not a skill
+generic_label,software,ignore,Wuzzuf label for the field not a skill
+generic_label,computer,ignore,Wuzzuf label for the field not a skill
+generic_label,it,ignore,Wuzzuf label for the field not a skill
+generic_label,science,ignore,Wuzzuf label for the field not a skill
+generic_label,computer engineering,ignore,Wuzzuf label for the field not a skill
+generic_label,technical,ignore,Wuzzuf label for the field not a skill

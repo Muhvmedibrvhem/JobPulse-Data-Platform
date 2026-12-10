@@ -1,0 +1,279 @@
+# Every value that can differ between machines comes from .env (the ":?" makes
+# docker compose stop with a clear message if a value is missing).
+# Containers talk to each other by SERVICE NAME (postgres, spark-master, ...), on port
+# numbers INSIDE the Docker network. The ports published to your PC are only for your browser/DBeaver.
+name: jobpulse
+
+# ---- shared by the Airflow services ----
+x-airflow-env: &airflow-env
+  AIRFLOW__CORE__EXECUTOR: LocalExecutor
+  AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+  AIRFLOW__CORE__FERNET_KEY: ${AIRFLOW_FERNET_KEY:?set AIRFLOW_FERNET_KEY in .env}
+  AIRFLOW__WEBSERVER__SECRET_KEY: ${AIRFLOW_SECRET_KEY:?set AIRFLOW_SECRET_KEY in .env}
+  AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:${AIRFLOW_DB_PASSWORD}@postgres:5432/airflow_meta
+  # what the jobs, dbt and the DAGs read
+  PG_HOST: postgres
+  PG_INTERNAL_PORT: "5432"
+  PG_USER: ${PG_USER}
+  PG_PASSWORD: ${PG_PASSWORD}
+  DB_ODS: jobpulse_ods
+  DB_STG: jobpulse_stg
+  DB_DWH: jobpulse_dwh
+  DATA_MOUNT: /data
+  SETTINGS_FILE: /opt/jobpulse/config/settings.yaml
+  PYTHONPATH: /opt/jobpulse/spark
+  DBT_PROFILES_DIR: /opt/jobpulse/dbt
+  DBT_TARGET_PATH: /tmp/dbt_target
+  DBT_LOG_PATH: /tmp/dbt_logs
+  SPARK_MASTER_URL: spark://spark-master:7077
+  SPARK_DRIVER_HOST: airflow-scheduler
+  SPARK_EXECUTOR_MEMORY: ${SPARK_EXECUTOR_MEMORY:?set SPARK_EXECUTOR_MEMORY in .env}
+  SPARK_APP_CORES: ${SPARK_APP_CORES:-1}   # cores one job may use (the worker has SPARK_WORKER_CORES)
+  PYSPARK_DRIVER_PYTHON: /usr/local/bin/python
+  STREAM_API_URL: http://stream-api:8000
+  STREAM_API_KEY: ${STREAM_API_KEY:-}
+
+x-airflow-build: &airflow-build
+  context: ./airflow
+  args:
+    AIRFLOW_VERSION: ${AIRFLOW_VERSION:?set AIRFLOW_VERSION in .env}
+    SPARK_VERSION: ${SPARK_VERSION:?set SPARK_VERSION in .env}
+    PG_JDBC_VERSION: ${PG_JDBC_VERSION:?set PG_JDBC_VERSION in .env}
+    DBT_POSTGRES_VERSION: ${DBT_POSTGRES_VERSION:?set DBT_POSTGRES_VERSION in .env}
+    DBT_CORE_VERSION: ${DBT_CORE_VERSION:?set DBT_CORE_VERSION in .env}
+
+x-airflow-volumes: &airflow-volumes
+  - ./airflow/dags:/opt/airflow/dags
+  - airflow_logs:/opt/airflow/logs
+  - ./spark:/opt/jobpulse/spark
+  - ./dbt:/opt/jobpulse/dbt
+  - ./config:/opt/jobpulse/config:ro
+  - ${DATA_DIR:?set DATA_DIR in .env}:/data
+  - ./scraper:/opt/jobpulse/scraper
+
+x-spark-build: &spark-build
+  context: ./spark
+  args:
+    SPARK_VERSION: ${SPARK_VERSION:?set SPARK_VERSION in .env}
+    PG_JDBC_VERSION: ${PG_JDBC_VERSION:?set PG_JDBC_VERSION in .env}
+
+services:
+  postgres: #service name : containers talk to each other by this name
+    image: postgres:${POSTGRES_VERSION:?set POSTGRES_VERSION in .env} #image name to pull from docker hub
+    container_name: jobpulse_postgres #container name
+    restart: unless-stopped 
+    environment: #used to set environment variables inside the container
+      POSTGRES_USER: ${PG_USER:?set PG_USER in .env}
+      POSTGRES_PASSWORD: ${PG_PASSWORD:?set PG_PASSWORD in .env}
+      AIRFLOW_DB_PASSWORD: ${AIRFLOW_DB_PASSWORD:?set AIRFLOW_DB_PASSWORD in .env}
+    ports:
+      - "${PG_PORT:?set PG_PORT in .env}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      # Init scripts run ONLY when the pgdata volume is created for the first time.
+      - ./postgres/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${PG_USER} -d postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  spark-master:
+    build: *spark-build
+    image: jobpulse-spark:${SPARK_VERSION}
+    container_name: jobpulse_spark_master
+    restart: unless-stopped
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.master.Master",
+              "--host", "spark-master", "--port", "7077", "--webui-port", "8080"]
+    ports:
+      - "${SPARK_UI_PORT:?set SPARK_UI_PORT in .env}:8080"
+
+  spark-worker:
+    build: *spark-build
+    image: jobpulse-spark:${SPARK_VERSION}
+    container_name: jobpulse_spark_worker
+    restart: unless-stopped
+    depends_on:
+      - spark-master
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker",
+              "spark://spark-master:7077", "--webui-port", "8081"]
+    environment:
+      SPARK_WORKER_MEMORY: ${SPARK_WORKER_MEMORY:?set SPARK_WORKER_MEMORY in .env}
+      SPARK_WORKER_CORES: ${SPARK_WORKER_CORES:?set SPARK_WORKER_CORES in .env}
+      PYTHONPATH: /opt/jobpulse/spark
+      DATA_MOUNT: /data
+      SETTINGS_FILE: /opt/jobpulse/config/settings.yaml
+    volumes:
+      - ./spark:/opt/jobpulse/spark:ro
+      - ./config:/opt/jobpulse/config:ro
+      - ${DATA_DIR}:/data:ro
+
+  airflow-init:
+    build: *airflow-build
+    image: jobpulse-airflow:${AIRFLOW_VERSION}
+    container_name: jobpulse_airflow_init
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      <<: *airflow-env
+      AIRFLOW_ADMIN_USER: ${AIRFLOW_ADMIN_USER:?set AIRFLOW_ADMIN_USER in .env}
+      AIRFLOW_ADMIN_PASSWORD: ${AIRFLOW_ADMIN_PASSWORD:?set AIRFLOW_ADMIN_PASSWORD in .env}
+    volumes: *airflow-volumes
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - |
+        airflow db migrate &&
+        (airflow users create --username "$$AIRFLOW_ADMIN_USER" --password "$$AIRFLOW_ADMIN_PASSWORD" \
+           --firstname Admin --lastname User --role Admin --email admin@example.com \
+         || echo "admin user already exists")
+
+  airflow-webserver:
+    build: *airflow-build
+    image: jobpulse-airflow:${AIRFLOW_VERSION}
+    container_name: jobpulse_airflow_web
+    restart: unless-stopped
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+    environment: *airflow-env
+    volumes: *airflow-volumes
+    command: ["airflow", "webserver"]
+    ports:
+      - "${AIRFLOW_PORT:?set AIRFLOW_PORT in .env}:8080"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:8080/health || exit 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+
+  # The scheduler also RUNS the tasks (LocalExecutor), so it is the one that starts spark-submit
+  # and dbt. Its service name (airflow-scheduler) is what the Spark workers use to reach the driver.
+  airflow-scheduler:
+    build: *airflow-build
+    image: jobpulse-airflow:${AIRFLOW_VERSION}
+    container_name: jobpulse_airflow_scheduler
+    restart: unless-stopped
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+      spark-master:
+        condition: service_started
+    environment: *airflow-env
+    volumes: *airflow-volumes
+    command: ["airflow", "scheduler"]
+
+
+  kafka:
+    image: apache/kafka:3.8.0
+    container_name: jobpulse_kafka
+    restart: unless-stopped
+    ports:
+      - "${KAFKA_EXTERNAL_PORT:-29092}:29092"
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: INTERNAL://:9092,EXTERNAL://:29092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: INTERNAL://kafka:9092,EXTERNAL://localhost:${KAFKA_EXTERNAL_PORT:-29092}
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: INTERNAL:PLAINTEXT,EXTERNAL:PLAINTEXT,CONTROLLER:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: INTERNAL
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_LOG_RETENTION_HOURS: 168
+      KAFKA_HEAP_OPTS: "-Xms256m -Xmx512m"
+    volumes:
+      - kafka_data:/var/lib/kafka/data
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --list > /dev/null"]
+      interval: 10s
+      timeout: 10s
+      retries: 12
+      start_period: 20s
+
+  kafka-init:
+    image: apache/kafka:3.8.0
+    container_name: jobpulse_kafka_init
+    depends_on:
+      kafka:
+        condition: service_healthy
+    restart: "no"
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - |
+        /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 --create --if-not-exists --topic jobpulse.jobs.raw --partitions 3 --replication-factor 1
+        /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 --create --if-not-exists --topic jobpulse.jobs.dlq --partitions 1 --replication-factor 1
+        /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 --list
+
+  kafka-ui:
+    image: provectuslabs/kafka-ui:v0.7.2
+    container_name: jobpulse_kafka_ui
+    depends_on:
+      kafka:
+        condition: service_healthy
+    restart: unless-stopped
+    ports:
+      - "${KAFKA_UI_PORT:-8088}:8080"
+    environment:
+      KAFKA_CLUSTERS_0_NAME: jobpulse
+      KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka:9092
+      JAVA_OPTS: "-Xmx256m"
+
+  stream-api:
+    build:
+      context: .
+      dockerfile: streaming/Dockerfile
+    image: jobpulse-stream:latest
+    container_name: jobpulse_stream_api
+    command: ["uvicorn", "app.api:create_app", "--factory", "--host", "0.0.0.0", "--port", "8000"]
+    restart: unless-stopped
+    environment:
+      KAFKA_BOOTSTRAP: kafka:9092
+      KAFKA_TOPIC_JOBS: jobpulse.jobs.raw
+      STREAM_API_KEY: ${STREAM_API_KEY:-}
+    ports:
+      - "${STREAM_API_PORT:-8000}:8000"
+    depends_on:
+      kafka:
+        condition: service_healthy
+
+
+  # The streaming job: Kafka -> ODS -> STG -> DWH (Spark Structured Streaming, one container, always running).
+  # It stops by itself when the initial load has not set the watermarks yet: start it AFTER initial_load.
+  # Stop it (docker compose stop stream-ingest) before you run initial_load or incremental_load.
+  # After "docker compose down -v" delete the folder .stream_state too (the Kafka offsets are stored there).
+  stream-ingest:
+    extends:
+      service: airflow-scheduler
+    container_name: jobpulse_stream_ingest
+    restart: on-failure:5
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - |
+        exec spark-submit --master local[2] --driver-memory 2g \
+          --conf spark.jars.ivy=/tmp/ivy \
+          --packages org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.3,org.postgresql:postgresql:42.7.4 \
+          /opt/jobpulse/spark/jobs/streaming/stream_jobs_to_dwh.py
+    environment:
+      KAFKA_BOOTSTRAP: kafka:9092
+      KAFKA_TOPIC_JOBS: jobpulse.jobs.raw
+      KAFKA_TOPIC_DLQ: jobpulse.jobs.dlq
+      STREAM_CHECKPOINT: /opt/jobpulse/checkpoints/jobs_to_ods
+      STREAM_TIMEZONE: Africa/Cairo
+    volumes:
+      - ./.stream_state/checkpoint:/opt/jobpulse/checkpoints
+      - ./.stream_state/ivy:/tmp/ivy
+    healthcheck:
+      disable: true
+    depends_on:
+      kafka:
+        condition: service_healthy
+
+
+volumes:
+  pgdata:
+  airflow_logs:
+  kafka_data:

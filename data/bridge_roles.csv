@@ -1,0 +1,44 @@
+﻿role_id,role_name,title_keywords,domain
+1,Software Engineer,software engineer;software developer;programmer;application developer;developer;software development engineer;application architect;software architect;software integration;integration engineer;software engineering;desktop developer;wpf developer;winforms developer;c++ developer;c developer;systems programmer,software
+2,Backend Developer,backend;back end;back-end;server side;api developer;.net developer;java developer;php developer;python developer;node.js developer;django;laravel developer;java engineer;python engineer;integration engineer;blockchain developer;smart contract developer,software
+3,Frontend Developer,FRONTEND;FRONT END;FRONT-END;REACT DEVELOPER;ANGULAR DEVELOPER;UI DEVELOPER;JAVASCRIPT DEVELOPER;WEB DEVELOPER;VUE DEVELOPER,software
+4,Full Stack Developer,full stack; full-stack; fullstack; mern; mean stack; wordpress developer; shopify developer,software
+5,Mobile Developer,mobile developer;android developer;ios developer;flutter;react native;mobile application developer;mobile app developer,software
+6,QA / Test Engineer,qa engineer;quality assurance;software tester;test engineer;testing engineer;sdet;automation tester;qa specialist;qa analyst;software quality;qa tester;qc engineer;software testing;test automation;qa automation;qa lead;performance engineer,software
+7,Data Analyst,data analyst;business intelligence;bi developer;reporting analyst;power bi;data analysis;data analytics;insights analyst;bi engineer;bi analyst,data
+8,Data Engineer,data engineer;etl developer;big data;data warehouse;data pipeline;data engineering;data governance;data quality;data management engineer;data tester,data
+9,Data Scientist,data scientist;data science;statistician,data
+10,Machine Learning / AI Engineer,machine learning; ml engineer; ai engineer; artificial intelligence; deep learning; nlp; computer vision; ai developer; ai data; prompt engineer; generative ai; llm engineer; mlops,ai
+011,DATABASE ADMINISTRATOR,database administrator; dba; database developer; sql developer; oracle developer; oracle apex; database specialist; database engineer,data
+12,BUSINESS / SYSTEMS ANALYST,business analyst;systems analyst;system analyst;functional analyst;product analyst;business systems,business
+13,ERP / Odoo Consultant,odoo;erp;sap;erpnext;functional consultant;oracle consultant;dynamics 365;implementation consultant;oracle;techno functional;scm consultant;crm consultant;salesforce;sap consultant;sap abap;sap fico;sap hana,business
+14,Network Engineer,network engineer;network administrator;network specialist;ccna;noc engineer;network support;network infrastructure;network analyst;network and system;network system;network officer;network security,Infrastructure
+015,System / IT Administrator,system administrator; sysadmin; it administrator; infrastructure engineer; windows administrator; linux administrator; it specialist; it engineer; systems administrator; system administration; it systems; it officer; vmware; systems engineer; system engineer; infrastructure specialist,infrastructure
+016,DevOps / Cloud Engineer,devops;cloud engineer;site reliability;sre;azure engineer;platform engineer;cloud architect;devsecops,infrastructure
+17,Cybersecurity Specialist,security engineer; cyber security; cybersecurity; information security; penetration tester; soc analyst; security analyst; it security; security lead; network security; security officer,security
+18,Embedded / IoT Engineer,embedded;iot;firmware;microcontroller;hardware engineer;robotics engineer;robotics,Systems
+19,UI/UX Designer,ui/ux;ux designer;ui designer;product designer;user experience;ui ux;ux/ui;web designer;uiux;ux ui,design
+20,Graphic / Motion Designer,graphic designer;graphic design;motion graphics;motion designer;animator;3d artist;3d designer;video editor;brand designer;multimedia designer;visual designer;motion graphic;multimedia production;graphic,design
+21,Game / Multimedia Developer ,game developer;unity developer;game programmer;multimedia developer;game designer;vr developer;ar developer;xr developer;unreal developer,graphics
+22,Pre-Sales / Solutions Engineer ,presales; pre sales; pre-sales; solutions engineer; solution engineer; solutions architect; solution architect; sales engineer; technical sales; technical consultant,business
+23,Project Manager,project manager;scrum master;project coordinator;delivery manager;delivery lead;program manager;project management,management
+24,Product Manager ,product manager;product owner;product lead,management
+25,Technical / Enterprise Architect,technical architect;enterprise architect;technical architect leader;principal architect,software
+26,Telecom Engineer,telecom engineer; telecommunications engineer; rf engineer; ran engineer; transmission engineer; microwave engineer; fiber optic engineer; core network engineer; telecom,infrastructure
+27,IT Manager / Digital Transformation,it manager;it supervisor;head of it;it director;digital transformation;it head;chief technology officer;cto;it team leader,management
+28,Technical Support Engineer,technical support engineer;technical support;it support;help desk;helpdesk;service desk;desktop support;application support;software support;support engineer;l1 support;l2 support;l3 support;customer support engineer,infrastructure
+29,Engineering Manager / Tech Lead ,technical lead;technical manager;tech lead;team lead;team leader;engineering manager;development manager;head of engineering;head of development;vp engineering;software manager;lead developer;lead engineer,management
+30,AI Researcher / Research Scientist,ai researcher;research scientist;research engineer;applied scientist;research assistant;machine learning researcher,ai
+31,MLOps Engineer,mlops;machine learning platform;ml platform;ai platform engineer;model deployment engineer,ai
+32,Data Architect / Modeler,data architect;bi architect;data modeler;data modeller;data modelling;analytics architect;information architect,data
+33,Industrial Automation / PLC Engineer,plc;scada;industrial automation;automation engineer;control engineer;controls engineer;instrumentation engineer;instrumentation and control,systems
+034,GRC / Compliance Specialist,GRC; COMPLIANCE ANALYST; COMPLIANCE OFFICER; COMPLIANCE SPECIALIST; RISK ANALYST; ISO 27001; INFORMATION SECURITY OFFICER; SECURITY AUDITOR; IT AUDITOR; IT AUDIT,Security
+35,Automation / RPA Developer,rpa developer;rpa;uipath;automation developer;power platform;power apps;power automate;low code developer;process automation,Software
+36,Technical Writer / Documentation Specialist,technical writer;documentation specialist;documentation engineer;content developer;technical content,business
+37,Technical Trainer / Instructor,technical trainer;instructor;trainer;teaching assistant;lecturer;teacher;mentor;bootcamp;curriculum developer;learning and development,education
+38,Digital Marketing Specialist,DIGITAL MARKETING;SEO SPECIALIST;SEO;SOCIAL MEDIA;PERFORMANCE MARKETING;CONTENT CREATOR;MARKETING SPECIALIST;MEDIA BUYER;COMMUNITY MANAGER;PPC,marketing
+39,Business Development / Sales Executive,business development;sales executive;sales representative;sales specialist;sales manager;account manager;account executive,business
+40,Customer Support / Success Specialist,CUSTOMER SERVICE;CUSTOMER SUPPORT;CUSTOMER SUCCESS;CALL CENTER;CONTACT CENTER;CUSTOMER CARE;CLIENT SUPPORT,business
+41,Systems / Hardware Test Engineer,hardware test;validation engineer;verification engineer;test technician;hardware validation;rf test,systems
+33,Industrial Automation / PLC Engineer,plc;scada;industrial automation;automation engineer;control engineer;controls engineer;instrumentation engineer;instrumentation and control,systems
+18,Embedded / IoT Engineer,embedded;iot;firmware;microcontroller;hardware engineer;robotics engineer;robotics,Systems

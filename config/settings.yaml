@@ -1,0 +1,43 @@
+# Project-level settings: the same for every team member.
+# (Things that differ per machine, such as passwords, ports and folders, live in .env.)
+project: jobpulse
+
+databases:
+  ods: jobpulse_ods
+  stg: jobpulse_stg
+  dwh: jobpulse_dwh
+  airflow_meta: airflow_meta
+
+schemas:
+  ods: ods
+  ops: ops
+  stg: stg
+  dwh: dwh
+  mart: mart
+
+# File names inside DATA_DIR (the landing folder).
+landing:
+  jobs_main: jobs_one_big_table.csv        # grows every scraper run (used by the initial load)
+  jobs_latest: jobs_latest.csv             # overwritten every run (only the newest jobs)
+  jobs_per_run_dir: jobs                   # folder of the per-run files
+  jobs_per_run_file: jobs_{run_id}.csv     # one file per run, e.g. jobs/jobs_20261124-221500.csv
+  universities: universities_one_big_table.csv
+  bridge_skills: bridge_skills.csv
+  bridge_roles: bridge_roles.csv
+  bridge_rules: bridge_rules.csv
+
+# Rules used by the ODS -> STG cleaning jobs (spark/common/stg_cleaning.py).
+cleaning:
+  # Names that arrive in ALL CAPS or all lower case are written in Title Case.
+  # These words stay lower case inside a name (but not as its first word):
+  small_words: ['a', 'an', 'and', 'as', 'at', 'by', 'for', 'from', 'in', 'of', 'on', 'or', 'the', 'to', 'with']  # quoted: bare on = true in YAML
+  # After Title Case, these words are written exactly like this (key = lower case):
+  acronyms: {ai: AI, api: API, sql: SQL, iot: IoT, olap: OLAP, uat: UAT, it: IT}
+  # Skill names that are lower case on purpose (never changed):
+  keep_lower_case: [scikit-learn]
+  #   # requirement_group: {old group: {course_type: standard group}} (used by clean_university).
+  requirement_group_map:
+    program:
+      compulsory: program_mandatory
+      project: program_mandatory
+      elective: program_elective

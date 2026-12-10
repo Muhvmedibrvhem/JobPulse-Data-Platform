@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+logs/
+.venv/
+dbt/.user.yml
+target/
+dbt_packages/
+
+# the state of the streaming job (Kafka offsets, jar cache): delete this folder after "docker compose down -v"
+.stream_state/
+
+# Files the scraper and the pipeline make (data/ itself is versioned: the bridge files and the universities file are inputs)
+data/jobs/
+data/outbox/
+data/reports/
+data/wuzzuf_runs.csv
+data/*.log
+data/.stream_heartbeat

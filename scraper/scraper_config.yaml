@@ -1,0 +1,118 @@
+# Settings of the Wuzzuf scraper. Change values HERE, never inside the .py files.
+# Relative paths are relative to THIS file.
+
+paths:
+  # Folder that receives the job files. Inside the JobPulse project it is the project's data folder.
+  # (When you test the scraper outside the project, point this anywhere you like, e.g. ./data)
+  data_dir: ../data
+  # Scraper log + run log. Kept next to the scraper, not in the data folder.
+  logs_dir: ./logs
+  # The project's settings file. When it exists, the names of the job files are read from its
+  # "landing" section (so scraper and pipelines can never disagree). When it does not exist
+  # (testing outside the project), the names in "output" below are used.
+  settings_file: ../config/settings.yaml
+
+output:
+  jobs_main: jobs_one_big_table.csv     # all jobs ever collected; grows every run
+  jobs_latest: jobs_latest.csv          # only the jobs of the LAST run; overwritten every run
+  jobs_per_run_dir: jobs                # folder of the per-run files
+  jobs_per_run_file: jobs_{run_id}.csv  # one file per run, e.g. jobs/jobs_20261124-221500.csv
+  log_file: wuzzuf_scraper.log          # job-by-job log (what was added / rejected / failed)
+  runs_log: wuzzuf_runs.csv             # run log: one row per run
+
+search:
+  base_url: https://wuzzuf.net
+  # {base}, {query} and {page} are filled in by the scraper.
+  # Open one such URL in your browser once to confirm it lists Egypt jobs for the keyword.
+  query_url: "{base}/search/jobs?a=hpb&q={query}&filters%5Bcountry%5D%5B0%5D=Egypt&start={page}"
+  # Used only when "queries" is empty (one plain search). Must end with &start={page}
+  search_url: "{base}/search/jobs?filters%5Bcountry%5D%5B0%5D=Egypt&start={page}"
+  pages_per_search: 2        # result pages to read PER keyword (15 jobs per page)
+  get_details: true          # false = search-page data only (much faster, but no description or skills)
+  queries:
+    # software
+    - software engineer
+    - backend developer
+    - frontend developer
+    - full stack developer
+    - mobile developer
+    - web developer
+    - python developer
+    - java developer
+    - dotnet developer
+    - react developer
+    - php developer
+    # data and AI
+    - data analyst
+    - data engineer
+    - data scientist
+    - machine learning engineer
+    - ai engineer
+    - etl developer
+    - power bi
+    - database administrator
+    # QA, business analysis, ERP
+    - qa engineer
+    - it business analyst
+    - systems analyst
+    - odoo developer
+    - erp consultant
+    - erp functional consultant
+    # infrastructure, security, support
+    - network engineer
+    - system administrator
+    - devops engineer
+    - cloud engineer
+    - cyber security
+    - embedded engineer
+    - it support
+    - help desk
+    # management and pre-sales
+    - it project manager
+    - technical project manager
+    - product manager
+    - presales engineer
+    # design, UI/UX, motion, 3D
+    - ui ux designer
+    - graphic designer
+    - motion graphics
+    - animator
+    - 3d artist
+
+filters:
+  # Keep jobs whose Wuzzuf category is in this list. Empty list = category filter off.
+  tech_categories:
+    - IT/Software Development
+  # Also keep jobs whose TITLE has a tech keyword (the keyword lists are in tech_titles.py).
+  # With both on, a job is kept when either one says it is tech.
+  filter_by_title: true
+  include_borderline: true   # true adds the noisier keywords (business analyst, developer, ...)
+
+politeness:                  # be gentle with Wuzzuf so we do not get blocked
+  pause_range: [2, 4]        # seconds, random, after every page
+  long_break_every: 40       # every N requests take a longer break
+  long_break_range: [20, 40] # seconds
+  retry_waits: [10, 30]      # on 429 / 5xx / timeout: wait 10 s, retry, wait 30 s, retry once more, give up
+  max_retry_after: 120       # if Wuzzuf sends a Retry-After header, wait that long (never more than this)
+  request_timeout: 20
+  max_page_failures_in_a_row: 3         # stop the run after this many search pages fail in a row
+  max_empty_first_pages_in_a_row: 2     # an empty first page of this many searches in a row may be a block
+  stop_search_after_no_new_pages: 2     # leave a keyword when this many pages in a row added nothing new
+
+http:
+  headers:
+    User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
+    Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    Accept-Language: "en-US,en;q=0.9"
+    Referer: "https://wuzzuf.net/"
+
+# Live sending of every new job to the JobPulse API.
+# Inside the scrape_and_stream DAG this whole section is replaced by the DAG (address and key come from .env),
+# so it only matters when you run the scraper by hand on your PC.
+streaming:
+  enabled: true
+  api_url: http://localhost:8000
+  api_key: ""     # the same value as STREAM_API_KEY in .env (leave empty when the API has no key)
+  timeout: 10     # seconds to wait for the API
+  cooldown: 30    # after a failure the scraper does not call the API for this many seconds (the jobs go to the outbox)
+  # outbox_dir:   # optional. Default: <data_dir>/outbox
